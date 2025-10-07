@@ -8,6 +8,7 @@ import igIcon from "../assets/image/CMT_icon_IG.png";
 import pinterasIcon from "../assets/image/CMT_icon_Pinterest.png";
 
 function Footer() {
+    
     return (
         <footer>
             <div className="containerFooter">
