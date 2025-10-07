@@ -10,6 +10,7 @@ import pinterasIcon from "../assets/image/CMT_icon_Pinterest.png";
 function Footer() {
     
     return (
+        
         <footer>
             <div className="containerFooter">
                 <div className="footerBrand">
