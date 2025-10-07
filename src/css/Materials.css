@@ -1,0 +1,351 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+
+.materialsDetailtop {
+    padding: 4rem 0;
+    text-align: center;
+}
+.materialsDetailtop p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.containerMaterials hr {
+    max-width: 500px;
+    margin: 0 auto;
+    margin-bottom: 4rem;
+    height: 3px;
+    border: none;
+    background-color: var(--bgHr);
+}
+.boxMaterialsOverAll {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.animalMade {
+    padding: 4rem 0;
+    text-align: center;
+}
+.animalMade h1 {
+    color: var(--bgFontContents);
+    font-size: 2.6rem;
+    font-weight: bold;
+}
+
+.containerBoxImageText {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+.textRigth {
+    text-align: right;
+}
+.boxImageTextMaterials {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6rem;
+    margin-bottom: 5rem;
+}
+.boxImageTextMaterials h1 {
+    font-size: 42px;
+    color: var(--bgFontContents);
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+.boxImageTextMaterials p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+.boxImageTextMaterials img {
+    max-width: 710px;
+    margin: 0 auto;
+}
+
+.boxContentBottom {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+.boxTitleContentBottom h1 {
+    text-align: center;
+    font-size: 2.6rem;
+    color: var(--bgFontContents);
+    margin-bottom: 6rem;
+    font-weight: bold;
+}
+.boxTextfooterBottom h1 {
+    color: var(--bgFontContents);
+    font-size: 2.6rem;
+    text-align: center;
+    padding: 4rem 0;
+    font-weight: bold;
+}
+.boxTextfooterBottom p {
+    text-align: center;
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+.textMatsecon {
+    display: none;
+}
+
+@media (min-width: 300px) {
+    .Materials {
+        margin-top: 10rem;
+    }
+    .materialsDetailtop,
+    .animalMade {
+        padding: 1rem 0;
+    }
+    .materialsDetailtop p,
+    .boxImageTextMaterials p,
+    .boxTextfooterBottom p {
+        font-size: 1rem;
+        text-align: center;
+    }
+    .containerMaterials hr {
+        max-width: 250px;
+        margin-bottom: 2rem;
+    }
+    .animalMade h1,.boxImageTextMaterials h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    .boxImageTextMaterials {
+        flex-wrap: wrap;
+        gap: 2rem;
+        margin-bottom: 1rem;
+    }
+    .reverFlex {
+        flex-wrap: wrap-reverse;
+    }
+    .boxTitleContentBottom h1 {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+    .boxTextfooterBottom h1 {
+        font-size: 1.8rem;
+        padding: 1rem 0;
+    }
+
+}
+@media (min-width: 700px) {
+    .materialsDetailtop p, .boxImageTextMaterials p, .boxTextfooterBottom p {
+        font-size: 1.2rem;
+    }
+    .animalMade h1, .boxImageTextMaterials h1, .boxTextfooterBottom h1 {
+        font-size: 2rem;
+    }
+}
+@media (min-width: 1400px) {
+    .Materials {
+        margin-top: 0;
+    }
+    .materialsDetailtop, .animalMade {
+        padding: 4rem 0;
+    }
+    .materialsDetailtop p, .boxImageTextMaterials p, .boxTextfooterBottom p {
+        font-size: 1.75rem;
+    }
+    .containerMaterials hr {
+        max-width: 500px;
+        margin-bottom: 4rem;
+    }
+    .animalMade h1, .boxImageTextMaterials h1, .boxTextfooterBottom h1 {
+        font-size: 2.6rem;
+    }
+    .boxImageTextMaterials {
+        flex-wrap: nowrap;
+        margin-bottom: 5rem;
+    }
+    .boxImageTextMaterials h1 {
+        text-align: left;
+    }
+    .textRigth h1 {
+        text-align: right;
+    }
+    .materialsDetailtop p, .boxImageTextMaterials p {
+        text-align: unset;
+    }
+    .boxTitleContentBottom h1 {
+        font-size: 2.6rem;
+        margin-bottom: 6rem;
+    }
+    .boxTextfooterBottom h1 {
+        padding: 4rem 0;
+    }
+}
+
+@media (max-width: 1800px) {
+    .materialsDetailtop p, .boxImageTextMaterials p, .boxTextfooterBottom p {
+        font-size: 1.35rem;
+    }
+    .animalMade h1, .boxImageTextMaterials h1, .boxTextfooterBottom h1,.boxTitleContentBottom h1 {
+        font-size: 2rem;
+    }
+    .boxImageTextMaterials {
+        max-width: 1400px;
+        gap: 4rem;
+    }
+}
+@media (max-width: 1200px) {
+    .materialsDetailtop p, .boxImageTextMaterials p, .boxTextfooterBottom p {
+        font-size: 0.9rem;
+    }
+    .textMatfirst {
+        display: none;
+    }
+    .textMatsecon {
+        display: block;
+    }
+    .materialsDetailtop {
+        padding: 1rem;
+    }
+    .containerBoxImageText {
+        padding: 0 1rem;
+    }
+    .animalMade h1, .boxImageTextMaterials h1, .boxTextfooterBottom h1, .boxTitleContentBottom h1 {
+        font-size: 1.25rem;
+    }
+    .boxImageTextMaterials {
+        gap: 2rem;
+    }
+}
+@media (max-width: 500px) {
+    .materialsDetailtop p, .boxImageTextMaterials p, .boxTextfooterBottom p {
+        font-size: 0.8rem;
+    }
+    .animalMade h1, .boxImageTextMaterials h1,
+    .boxTitleContentBottom h1,
+    .boxTextfooterBottom h1 {
+        font-size: 1.5rem;
+    }
+    .materialsDetailtop {
+        padding: 1rem;
+    }
+    .boxImageTextMaterials {
+        gap: 1rem;
+    }
+    .boxImageTextMaterials h1 {
+        margin-bottom: 1rem;
+    }
+    .containerBoxImageText {
+        padding: 0 1rem;
+    }
+    .boxContentBottom {
+        padding: 1rem;
+    }
+    .textMatfirst {
+        display: none;
+    }
+    .textMatsecon {
+        display: block;
+    }
+    /* .boxImageTextMaterials p {
+        text-align: left;
+    } */
+}
+
+/* @media screen and (max-width: 1600px) {
+    .materialsDetailtop {
+        padding: 2rem 0;
+    }
+    .materialsDetailtop p {
+        font-size: 1.5rem;
+    }
+    .animalMade h1 {
+        font-size: 2.25rem;
+    }
+    .boxImageTextMaterials h1 {
+        font-size: 32px;
+    }
+    .boxImageTextMaterials p,
+    .boxTextfooterBottom p {
+        font-size: 22px;
+    }
+    .boxTextfooterBottom h1 {
+        font-size: 2.25rem;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .materialsDetailtop p {
+        font-size: 1.25rem;
+    }
+    .containerMaterials hr {
+        margin-bottom: 2.5rem;
+    }
+    .animalMade {
+        padding: 2rem 0;
+    }
+}
+
+@media screen and (max-width: 1366px) {
+    .Materials {
+        margin-top: 10rem;
+    }
+    .materialsDetailtop p {
+        font-size: 1.5rem;
+    }
+    .boxImageTextMaterials {
+        padding: 0 1rem;
+        gap: 4rem;
+    }
+    .boxImageTextMaterials img {
+        max-width: 550px;
+    }
+}
+@media screen and (max-width: 850px) {
+    .materialsDetailtop {
+        padding: 2rem 0;
+    }
+    .materialsDetailtop p {
+        font-size: 1.25rem;
+        padding: 0 1rem;
+    }
+    .boxImageTextMaterials {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    .boxImageTextMaterials {
+        text-align: left;
+    }
+    .animalMade {
+        padding: 2rem 0;
+    }
+    .boxImageTextMaterials h1 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+    .boxImageTextMaterials p {
+        font-size: 1rem;
+    }
+    .reverFlex {
+        flex-wrap: wrap-reverse;
+    }
+    .textRigth {
+        text-align: left;
+    }
+    .boxTextfooterBottom p {
+        font-size: 1.2rem;
+    }
+}
+@media screen and (max-width: 500px) {
+    .materialsDetailtop p {
+        font-size: 1rem;
+    }
+    .animalMade h1,
+    .boxTitleContentBottom h1,
+    .boxTextfooterBottom h1 {
+        font-size: 1.75rem;
+    }
+    .boxTextfooterBottom p {
+        font-size: 0.8rem;
+    }
+} */

@@ -1,0 +1,8 @@
+@media screen and (max-width: 500px) {
+    .textDomotex {
+        padding-bottom: 1rem;
+    }
+    .textTitleBlogNews h1 {
+        font-size: 1.25rem;
+    }
+}

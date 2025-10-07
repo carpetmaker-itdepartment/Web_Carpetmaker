@@ -1,0 +1,325 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+}
+
+
+a {
+    text-decoration: none;
+    color: var(--bgFont);
+}
+.navbarHeader {
+    width: 100%;
+    background-color: var(--bg);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+.block-wrapper {
+    max-width: calc(100% - 100px);
+    margin: auto;
+    width: 100%;
+}
+.top-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.top-logo {
+    width: 100%;
+    max-width: 400px;
+    object-fit: cover;
+}
+.logo {
+    width: 100%;
+    object-fit: cover;
+}
+.container-miniLogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.minilogo {
+    width: 140px;
+    object-fit: cover;
+}
+.top-main {
+    width: 100%;
+}
+.top-list {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+}
+.top-social {
+    width: 100%;
+}
+.social-list {
+    display: flex;
+    justify-content: end;
+}
+.social-list .all-social ul {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    list-style: none;
+}
+.all-social img {
+    width: 28px;
+    height: 28px;
+}
+.top-link {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 3rem;
+}
+.top-menu .main-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.top-menu .main-list li a {
+    text-decoration: none;
+    color: var(--bgFont);
+}
+.top-view ul {
+    list-style: none;
+}
+/* .main-list li {
+    padding: 0.5rem 0;
+} */
+.main-list li a {
+    position: relative;
+    display: inline-block;
+    transition: all 1ms cubic-bezier(0.075, 0.82, 0.165, 1);
+    padding: 0.2rem 0;
+}
+.ourStory {
+    color: var(--bgFont);
+    cursor: pointer;
+}
+.main-list li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0%;
+    display: block;
+    transition: all 0.3s ease;
+}
+.main-list li a:hover::after {
+    width: 100%;
+    height: 3px;
+    background-color: var(--bgHr);
+}
+.main-list li a.active::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: var(--bgHr);
+    bottom: 0%;
+    display: block;
+}
+/* ---- dropdown ------ */
+.drop-menu {
+    display: none;
+    position: absolute;
+    background-color: var(--bg);
+    /* padding-top: 0.5rem; */
+    min-width: 160px;
+    /* box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); */
+    z-index: 1;
+}
+.drop-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+    margin-right: 2rem;
+}
+.drop-menu ul li {
+    display: inline-block;
+    transition: all 1ms cubic-bezier(0.075, 0.82, 0.165, 1);
+    position: relative;
+}
+.main-list li:hover .drop-menu {
+    display: block;
+}
+
+/* ---- toggle ---- */
+.nav__toggler {
+    cursor: pointer;
+    display: none;
+    width: 100%;
+}
+.activeMenu {
+    display: none;
+}
+.main-list a {
+    position: relative;
+}
+.main-list a.activeNav {
+    border-bottom: 3px solid var(--bgHr);
+}
+
+
+@media screen and (max-width: 1600px) {
+    .top-menu .main-list {
+        gap: 1rem;
+    }
+    .top-menu .main-list {
+        font-size: 1rem;
+    }
+    .logo {
+        width: 80%;
+    }
+}
+@media screen and (max-width: 1366px) {
+    .activeMenu {
+        background-color: var(--bg);
+        display: block;
+        position: absolute;
+        top: 100%;
+        height: 100vh;
+        right: 0;
+        width: 0%;
+        margin: 0;
+        transition: all 0.5s ease-in-out;
+    }
+    .activeMenu.menuActive {
+        width: 40%;
+    }
+    .logo {
+        max-width: 400px;
+    }
+    .navbarHeader {
+        position: fixed;
+    }
+    .nav__toggler {
+        display: block;
+    }
+
+    .top-main {
+        display: none;
+    }
+    .container-miniLogo {
+        justify-content: start;
+    }
+}
+/* @media (max-width: 1100px) {
+    .logo {
+        max-width:200px;
+    }
+} */
+@media (max-width: 550px) {
+    .activeMenu {
+        background-color: var(--bg);
+        display: block;
+        position: absolute;
+        top: 100%;
+        height: 100vh;
+        right: 0;
+        width: 0%;
+        margin: 0;
+        transition: all 0.5s ease-in-out;
+    }
+    .activeMenu.menuActive {
+        width: 100%;
+    }
+    .logo {
+        max-width: 200px;
+    }
+}
+.nav__active {
+    transform: translateX(0%);
+}
+/* Toggle Icon Animation */
+.nav__toggler {
+    max-width: 50px;
+}
+.nav__toggler div {
+    width: 2.5rem;
+    height: 0.2rem;
+    margin: 0.26rem;
+    background: var(--bgHr);
+    transition: 0.3s ease-in;
+  }
+.toggle .line1 {
+    transform: rotate(-45deg) translate(-5px, 5px);
+  }
+  .toggle .line2 {
+    opacity: 0;
+  }
+  .toggle .line3 {
+    transform: rotate(45deg) translate(-5px, -5px);
+  }
+
+  /* Dropdown Menu */
+  .activeMenu-Ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .all-social-drop {
+    padding-left: 1rem;
+    border: 1px solid var(--bgFont);
+  }
+  .all-social-drop ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0.5rem 0;
+    margin-bottom: 0;
+  }
+.activeMenu-Ul .nav-item {
+    border: 1px solid var(--bgFont);
+    padding-left: 1rem;
+}
+.dropList {
+    list-style: none;
+}
+.dropList li {
+    padding: 0.5rem 0;
+    padding-left: 2rem;
+    border: none;
+    text-transform: uppercase;
+}
+  
+
+  .nav-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .nav-item .toggleSubmenu {
+    border-left: 1px solid var(--bgFont);
+    border-right: 1px solid var(--bgFont);
+    outline-style: none;
+    /* border: 1px solid var(--bgFont); */
+    width: 20%;
+    background-color: transparent;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  .linkDrop,
+  .toggleSubmenu {
+    padding: 0.5rem 0;
+  }
+  .p-0 {
+    border-left: 1px solid var(--bgFont);
+    border-right: 1px solid var(--bgFont);
+  }
+  

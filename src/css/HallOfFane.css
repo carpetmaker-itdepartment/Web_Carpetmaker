@@ -1,0 +1,522 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+.containerHallTop img {
+    width: 100%;
+}
+.containerHallTop p {
+    text-align: center;
+    margin: 4rem 0;
+    color: var(--bgfontHome);
+    font-size: 1.75rem;
+    letter-spacing: 1.5px;
+}
+.containerHallTop hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 0 auto;
+    margin-bottom: 6rem;
+    background-color: var(--bgHr);
+}
+
+/* -------------------- */
+.sectionContent1 {
+    background-color: var(--bgContents4);
+}
+.containerSectionContent1 {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+
+.sectionContent1 img {
+    width: 100%;
+    max-height: 100%;
+}
+.sectionContent1 h1 {
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+.sectionContent1 p {
+    font-size: 1.75rem;
+    color: var(--bgfontHome);
+    letter-spacing: 1px;
+}
+.textDetailHall {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* -------------------------------- */
+.sectionContent2 {
+    padding-top: 4rem;
+}
+.boxImageHall {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.boxImageHall img {
+    width: 100%;
+}
+.boxTextHall {
+    text-align: center;
+}
+.boxTextHall h1 {
+    padding: 3rem 0;
+    color: var(--bgFontContents);
+    font-size: 2.25rem;
+    font-weight: bold;
+}
+.boxTextHall p {
+    font-size: 1.5rem;
+    color: var(--bgfontHome);
+}
+
+.contentAward {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: calc(100% - 143px);
+    margin: 4rem auto;
+}
+.containerAward {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+}
+.containerAward img {
+    width: 100%;
+}
+.containerAward  h1 {
+    text-align: center;
+    min-height: 110px;
+    padding-top: 1rem;
+    color: var(--bgFontContents);
+    font-size: 2.25rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.containerAward p {
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--bgfontHome);
+    letter-spacing: 1px;
+}
+.sectionContent2 hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 0 auto;
+    margin-bottom: 6rem;
+    background-color: var(--bgHr);
+}
+
+/* --------------------------------------------- */
+.sectionContent3 {
+    background-color: var(--bgContents4);
+}
+.containerSectionContent3 {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+.containerSectionContent3 img {
+    width: 100%;
+    max-height: 400px;
+}
+.textDetailHall2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.textDetailHall2 h1 {
+    font-family: "Cinzel";
+    font-weight: normal;
+    font-size: 3rem;
+    color: var(--bgFontContents);
+}
+
+/* ---------------------------------------------- */
+.sectionContent4 {
+    padding: 4rem 0;
+}
+.containerSectionContent4 {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    align-items: center;
+}
+.detailContent4 {
+    margin-left: 166px;
+}
+.detailContent4 h1 {
+    color: var(--bgFontContents);
+    font-family: "Cinzel";
+    font-weight: normal;
+    font-size: 3.125rem;
+}
+.contentDemark {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.boxImgContent4 img {
+    max-width: 333px;
+    max-height: 267px;
+}
+.textContent4 {
+    text-align: center;
+    color: var(--bgFontContents);
+}
+.textContent4 h1 {
+    font-size: 2.25rem;
+    min-height: 100px;
+    font-weight: bold;
+}
+.textContent4 p {
+    font-size: 1.5rem;
+}
+.sectionContent4 hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 4rem auto;
+    background-color: var(--bgHr);
+}
+
+/* .greenIndust {
+    height: 200px;
+} */
+
+.wecareTeam {
+    padding-left: 10rem;
+}
+.boxWecareImg {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+.wecareTeamImg {
+    max-width: 740px;
+    max-height: 100%;
+}
+.labour {
+    display: flex;
+    justify-content: center;
+}
+.labour img {
+    max-width: 533px;
+    max-height: 355px;
+}
+
+/* ------------------------------------------------- */
+.contentBottomHall {
+    background-color: var(--bgContents4);
+    padding: 4rem 0;
+}
+.containerContentBottomHall {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+.containerContentBottomHall p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.containerContentBottomHall h1 {
+    margin-top: 4rem;
+    color: var(--bgFontContents);
+    font-family: "Cinzel";
+    font-size: 3rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+.boxImageHallofFame {
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+
+
+@media (max-width: 1800px) {
+    .containerHallTop p {
+        margin: 2rem 0;
+        font-size: 1.35rem;
+        padding: 1rem 0;
+    }
+    .sectionContent1 img {
+        height: auto;
+    }
+    .sectionContent1 h1,
+    .textDetailHall2 h1,
+    .detailContent4 h1,
+    .containerContentBottomHall h1 {
+        font-size: 2.25rem;
+    }
+    .boxImageHall {
+        max-width: 700px;
+    }
+    .sectionContent1 p,
+    .boxTextHall p,
+    .containerContentBottomHall p{
+        font-size: 1.25rem;
+    }
+    .textContent4 h1  {
+        font-size: 1.35rem;
+        min-height: 50px;
+    }
+    .containerAward p {
+        font-size: 1.2rem;
+    }
+    .textContent4 p {
+        font-size: 1.1rem;
+    }
+    .boxTextHall h1,
+    .containerAward h1 {
+        font-size: 1.8rem;
+    }
+    .containerAward h1 {
+        min-height: 80px;
+    }
+    .wecareTeam {
+        padding-left: 9rem;
+    }
+    .detailContent4 h1 {
+        padding-left: 7rem;
+    }
+    .boxImageHallofFame {
+        max-width: 300px;
+        max-height: 300px;
+    }
+    /* .containerAward img {
+        height: 100%;
+    } */
+}
+@media (max-width: 1400px) {
+    .halloffame {
+        margin-top: 10rem;
+    }
+    .containerHallTop p {
+        margin: 4rem 0;
+        font-size: 1.75rem;
+    }
+    .containerSectionContent1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .sectionContent1 h1, .textDetailHall2 h1, .detailContent4 h1, .containerContentBottomHall h1 {
+        font-size: 3rem;
+    }
+    .containerSectionContent1 {
+        padding: 0;
+    }
+    .sectionContent1 p,
+    .sectionContent1 h1 {
+        text-align: left;
+    }
+    .sectionContent1 p, .boxTextHall p, .containerContentBottomHall p {
+        font-size: 1.75rem;
+    }
+    .sectionContent1 img {
+        height: 100%;
+    }
+    .boxTextHall h1 {
+        padding: 3rem 0;
+        font-size: 2.25rem;
+    }
+    .contentAward {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 4rem auto;
+        max-width: calc(100% - 50px);
+    }
+    .detailContent4 {
+        margin-left: 0;
+    }
+    .containerSectionContent3, .containerSectionContent4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .textDetailHall2 h1,
+    .detailContent4 h1 {
+        text-align: left;
+    }
+    .textContent4 p {
+        font-size: 1.5rem;
+    }
+    .wecareTeam {
+        padding-left: 1rem;
+    }
+    .containerAward img {
+        width: 100%;
+        /* height: 100%; */
+    }
+    /* .boxImageHallofFame {
+        max-height: 250px;
+    } */
+    
+}
+@media (max-width: 1300px) {
+    .halloffame {
+        margin-top: 10rem;
+    }
+    .sectionContent1 p, .sectionContent1 h1 {
+        text-align: center;
+    }
+    .detailContent4 h1 {
+        padding-left: 2rem;
+    }
+    .containerHallTop p {
+        font-size: 1.5rem;
+        padding: 0 1rem;
+    }
+    .containerHallTop hr,
+    .sectionContent2 hr, .sectionContent4 hr {
+        max-width: 500px;
+        margin-bottom: 4rem;
+    }
+    .sectionContent1 h1, .textDetailHall2 h1, .detailContent4 h1, .containerContentBottomHall h1 {
+        font-size: 1.8rem;
+    }
+    .sectionContent1 p, .boxTextHall p, .textContent4 p, .containerContentBottomHall p {
+        font-size: 1.1rem;
+    }
+    .boxTextHall h1 {
+        font-size: 2rem;
+    }
+    .containerAward h1 {
+        font-size: 1.8rem; 
+        min-height: 60px;   
+    }
+    .containerAward p {
+        font-size: 1.1rem;
+    }
+    .containerSectionContent1 {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 4rem;
+        padding: 1rem;
+    }
+    .wecareTeamImg {
+        max-width: 100%;
+    }
+    .textDetailHall {
+        max-width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+@media (max-width: 500px) {
+    .halloffame {
+        margin-top: 10rem;
+    }
+    .containerHallTop p {
+        margin: 1rem;
+        font-size: 0.8rem;
+    }
+    .containerHallTop hr {
+        max-width: 250px;
+        margin-bottom: 2rem;
+    }
+    .containerSectionContent1 {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0.5rem;
+    }
+    .sectionContent1 h1,
+    .textDetailHall2 h1,
+    .detailContent4 h1,
+    .containerContentBottomHall h1 {
+        font-size: 1.2rem;
+    }
+    .textDetailHall {
+        padding: 0 1rem;
+        padding-top: 1rem;
+    }
+    .sectionContent1 p,
+    .boxTextHall p,
+    .textContent4 p,
+    .containerContentBottomHall p {
+        font-size: 0.8rem;
+    }
+    .sectionContent2 {
+        padding-top: 2rem;
+    }
+    .boxTextHall h1 {
+        padding: 1.5rem 0;
+        font-size: 1.2rem;
+    }
+    .contentAward {
+        grid-template-columns: repeat(1, 1fr);
+        max-width: calc(100% - 16px);
+    margin: 2rem auto;
+    }
+    .containerSectionContent3,
+    .containerSectionContent4 {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1rem;
+    }
+    .detailContent4 {
+        margin-left: 0;
+    }
+    .containerAward h1 {
+        font-size: 1.25rem;
+        min-height: 50px;
+    }
+    .containerAward p {
+        font-size: 0.8rem;
+    }
+    .sectionContent2 hr,
+    .sectionContent4 hr {
+        max-width: 250px;
+        margin-bottom: 2rem;
+    }
+    .textContent4 h1 {
+        font-size: 1.35rem;
+    }
+    .textDetailHall2 h1 {
+        padding-top: 1rem;
+    }
+    .detailContent4 h1 {
+        padding-left: 0;
+    }
+    .sectionContent4 {
+        padding: 2rem 0;
+    }
+    .boxImgContent4 img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .wecareTeam {
+        padding: 1rem;
+    }
+    .sectionContent1 h1, .textDetailHall2 h1, .detailContent4 h1, .containerContentBottomHall h1,
+    .sectionContent1 p, .boxTextHall p, .textContent4 p, .containerContentBottomHall p {
+        text-align: center;
+    }
+    .textHallfrist {
+        display: none;
+    }
+    .textHallsecon {
+        display: block;
+    }
+    .contentPrime {
+        padding: 0 1rem;
+    }
+}

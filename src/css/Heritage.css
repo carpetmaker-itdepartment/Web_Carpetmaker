@@ -1,0 +1,567 @@
+/* @font-face {
+    font-family: 'CSPrajade';
+    src: url('../assets/fonts/CSPraJad-bold v2.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+} */
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+ .contentHerTop {
+    background-color: white;
+ }
+.imgHeritageTop {
+    width: 100%;
+    max-height: 600px;
+}
+.textBoxHeritage {
+    margin: 6rem 0;
+}
+.textBoxHeritage p {
+    color: var(--bgFontContents);
+    font-family: "CSPrajade";
+    font-size: 1.875rem;
+    letter-spacing: 1px;
+    text-align: center;
+    font-weight: normal;
+    padding: 0 1rem;
+    word-spacing: 3px;
+}
+.contentHerTop hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 0 auto;
+    margin-bottom: 6rem;
+    background-color: var(--bgHr);
+}
+.boxContentFounded {
+    margin-bottom: 6rem;
+}
+/* .gridBoxContentsFound {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+    padding: 0 1rem;
+    max-width: calc(100% - 133px);
+    margin: 0 auto;
+} */
+.gridBoxContentsFound img {
+    max-width: 50rem;
+}
+.gridBoxContentsFound {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 68px;
+    max-width: calc(100% - 100px);
+    margin: 0 auto;
+}
+.heritageTextFound {
+    max-width: 690px;
+    max-height: 376px;
+    margin: 0 auto;
+}
+.gridBoxContentsFound h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--bgFontContents);
+    letter-spacing: 1px;
+}
+.gridBoxContentsFound p {
+    font-size: 2rem;
+    font-weight: normal;
+    color: var(--bgFontContents);
+    letter-spacing: 1px;
+}
+
+/* -------------------------------- */
+.detailHeritage {
+    background-color: var(--bgContents4);
+    height: 457px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.detailHeritage div {
+    max-width: calc(100% - 133px);
+    margin: 6.4rem auto;
+}
+.detailHeritage p {
+    text-align: center;
+    font-family: "Cinzel";
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    color: #707070;
+}
+
+/* --------------------------------- */
+.boxContentBottom {
+    padding: 4rem 1rem;
+}
+.containerContentBottom {
+    max-width: calc(100% - 111px);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+    padding: 6rem 0;
+}
+.topContent,
+.bottomContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    max-height: 100%;
+}
+/* .textTopContents {
+    max-width: 829px;
+    max-height: 463px;
+} */
+.topContent p,
+.bottomContent p,
+.contentDetailBottom p {
+    color: var(--bgFontContents);
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+.topContent img,
+.bottomContent img {
+    max-width: 760px;
+}
+.bottomContent h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--bgFontContents);
+    letter-spacing: 1px;
+}
+.contentDetailBottom {
+    max-width: calc(100% - 300px);
+    margin: 0 auto;
+}
+.contentDetailBottom p {
+    text-align: center;
+}
+
+/* --------------------------------------------------- */
+.boxImageContent {
+    padding: 4rem 0;
+    background-color: var(--bgContents4);
+}
+.containerBoxContentImg {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1654px;
+    margin: 0 auto;
+}
+.containerBoxContentImg div  {
+    max-width: 500px;
+}
+.containerBoxContentImg img {
+    width: 100%;
+}
+.texthiden {
+    display: none;
+}
+
+
+/* @media (min-width: 300px) {
+    .heritage {
+        margin-top: 10;
+    }
+    .textBoxHeritage {
+        margin: 2rem 0;
+    }
+    .textBoxHeritage p {
+        font-size: 1rem;
+    }
+    .contentHerTop hr {
+        max-width: 250px;
+        margin-bottom: 1.5rem;
+    }
+    .gridBoxContentsFound {
+        max-width: calc(100% - 16px);
+        gap: 1rem;
+    }
+    .gridBoxContentsFound img {
+        max-width: 100%;
+    }
+    .boxContentFounded {
+        margin-bottom: 2rem;
+    }
+    .gridBoxContentsFound h1 {
+        font-size: 1.5rem;
+    }
+    .gridBoxContentsFound p {
+        font-size: 1rem;
+    }
+    .detailHeritage div {
+        max-width: calc(100% - 16px);
+        margin: 1rem auto;
+    }
+    .detailHeritage {
+        height: auto;
+    }
+    .detailHeritage p {
+        font-size: 1rem;
+    }
+    .containerContentBottom {
+        max-width: calc(100% - 16px);
+        padding: 1rem 0;
+        gap: 2rem;
+    }
+    .topContent p, .bottomContent p, .contentDetailBottom p {
+        font-size: 1rem;
+    }
+    .topContent, .bottomContent {
+        gap: 1rem;
+    }
+    .topContent {
+        flex-wrap: wrap-reverse;
+    }
+    .bottomContent h1 {
+        font-size: 1.5rem;
+    }
+    .contentDetailBottom {
+        max-width: calc(100% - 16px);
+    }
+}
+@media (min-width: 700px) {
+    .textBoxHeritage p {
+        font-size: 1.5rem;
+    }
+    .contentHerTop hr {
+        max-width: 500px;
+        margin-bottom: 2rem;
+    }
+    .gridBoxContentsFound h1 {
+        font-size: 2rem;
+    }
+    .gridBoxContentsFound p {
+        font-size: 1.5rem;
+    }
+    .detailHeritage p {
+        font-size: 1.8rem;
+    }
+    .topContent p, .bottomContent p, .contentDetailBottom p {
+        font-size: 1.5rem;
+    }
+    .heritageTextFound {
+        max-width: 100%;
+    }
+    .topContent img, .bottomContent img {
+        max-width: 100%;
+    }
+} */
+
+@media (max-width: 1800px) {
+    .heritage {
+        margin-top: 0;
+    }
+    .textBoxHeritage {
+        margin: 6rem 0;
+    }
+    .textBoxHeritage p {
+        font-size: 1.5rem;
+    }
+    .gridBoxContentsFound h1 {
+        font-size: 1.5rem;
+    }
+    .gridBoxContentsFound p {
+        font-size: 1.25rem;
+    }
+    .detailHeritage p {
+        font-size: 1.6rem;
+    }
+    .detailHeritage {
+        max-height: 300px;
+    }
+    .contentHerTop hr {
+        margin-bottom: 4rem;
+    }
+    .gridBoxContentsFound {
+        gap: 68px;
+        max-width: calc(100% - 100px);
+        flex-wrap: nowrap;
+    }
+    .gridBoxContentsFound img {
+        max-width: 54rem;
+    }
+    .heritageTextFound {
+        max-width: 600px;
+    }
+    .detailHeritage div {
+        max-width: calc(100% - 130px);
+        margin: 6rem auto;
+    }
+    .containerContentBottom {
+        max-width: calc(100% - 100px);
+    }
+    .topContent {
+        flex-wrap: nowrap;
+    }
+    .topContent img, .bottomContent img {
+        max-width: 700px;
+    }
+    /* .textTopContents,
+    .bottomContent  {
+        max-width: 600px;
+    } */
+    .bottomContent .textBottomContents {
+        text-align: left;
+    }
+    .bottomContent {
+        flex-wrap: nowrap;
+    }
+    .containerContentBottom {
+        gap: 6rem;
+        padding: 4rem 0;
+    }
+    .bottomContent h1 {
+        font-size: 1.3rem;
+    }
+    .topContent p,
+    .bottomContent p,
+    .contentDetailBottom p {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 1600px) {
+    
+    .textBoxHeritage {
+        margin: 4rem 0;
+    }
+    .heritageTextFound h1,
+    .heritageTextFound p {
+        font-size: 1.5rem;
+    }
+    .gridBoxContentsFound img {
+        max-width: 100%;
+    }
+    /* .topContent img,
+    .bottomContent img {
+        max-width: 100%;
+    } */
+    .detailHeritage p {
+        font-size: 1.8rem;
+    }
+    .detailHeritage div {
+        margin: 4rem auto;
+    }
+    .topContent p, .bottomContent p, .contentDetailBottom p {
+        font-size: 1.25rem;
+    }
+}
+@media (max-width: 1500px) {
+    .textBoxHeritage {
+        margin: 2rem 0;
+    }
+    .textBoxHeritage p {
+        font-size: 1.5rem;
+    }
+    .contentHerTop hr {
+        margin-bottom: 2.5rem;
+    }
+    .detailHeritage {
+        height: auto;
+    }
+    .detailHeritage div {
+        margin: 2rem 0;
+    }
+    .containerContentBottom {
+        padding: 2rem 0;
+    }
+    /* .topContent img, .bottomContent img {
+        max-width: 760px;
+    } */
+    .detailHeritage p {
+        font-size: 1.5rem;
+    }
+}
+@media (max-width: 1366px) {
+    .heritage {
+        margin-top: 10rem;
+    }
+    .textBoxHeritage {
+        margin: 2rem 0;
+    }
+    .contentHerTop hr {
+        margin-bottom: 4rem;
+    }
+    .textBoxHeritage p {
+        font-size: 1.25rem;
+    }
+    .textvis {
+        display: none;
+    }
+    .texthiden {
+        display: block;
+    }
+    .textBottomContents {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    .gridBoxContentsFound {
+        flex-direction: column;
+        max-width: calc(100% - 50px);
+        text-align: center;
+        gap: 2rem;
+    }
+    .detailHeritage {
+        height: 200px;
+    }
+    .detailHeritage p {
+        font-size: 1.25rem;
+    }
+    .gridBoxContentsFound h1 {
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    .gridBoxContentsFound p {
+        font-size: 1.25rem;
+    }
+    .topContent,
+    .bottomContent {
+        max-height: 1500px;
+        gap: 1rem;
+        margin: 0 auto;
+    }
+    .topContent {
+        flex-wrap: wrap-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .bottomContent {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    .bottomContent h1 {
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    .boxContentFounded {
+        margin-bottom: 2rem;
+    }
+    .topContent p, .bottomContent p, .contentDetailBottom p {
+        text-align: center;
+        font-size: 1.25rem;
+    }
+    .containerContentBottom {
+        gap: 1rem;
+    }
+    .textTopContents,
+    .heritageTextFound,
+    .textBottomContents {
+        max-width: 100%;
+    }
+    .contentDetailBottom {
+        max-width: calc(100% - 50px);
+    }
+}
+@media (max-width: 500px) {
+    .textBoxHeritage p {
+        font-size: 0.8rem;
+    }
+    .gridBoxContentsFound {
+        max-width: calc(100% - 50px);
+    }
+    .contentHerTop hr {
+        max-width: 250px;
+        margin: 2rem auto;
+    }
+    .gridBoxContentsFound h1 {
+        font-size: 1.1rem;
+    }
+    .gridBoxContentsFound img {
+        max-width: 30rem;
+    }
+    .detailHeritage div {
+        max-width: calc(100% - 50px);
+    }
+    .detailHeritage {
+        height: 180px;
+    }
+    .detailHeritage p {
+        font-size: 0.8rem;
+        margin-bottom: 0;
+    }
+    .gridBoxContentsFound p {
+        font-size: 0.8rem;
+    }
+    .topContent img,
+    .bottomContent img,
+    .gridBoxContentsFound img  {
+        max-width: 350px;
+    }
+    .bottomContent h1 {
+        font-size: 1rem;
+    }
+    .containerContentBottom {
+        max-width: calc(100% - 50px);
+    }
+    .topContent p,
+    .bottomContent p {
+        font-size: 0.8rem;
+    }
+    .contentDetailBottom p {
+        font-size: 0.8rem;
+    }
+    .contentDetailBottom {
+        max-width: calc(100% - 50px);
+        margin: 0 auto;
+    }
+}
+
+
+
+/* ซ่อนเริ่มต้น */
+.animate-left, .animate-right {
+  opacity: 0;
+  transform: translateX(0);
+  transition: all 0.8s ease-out;
+}
+
+/* เมื่อเลื่อนเข้ามา */
+.animate-left.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: animate-left 0.8s ease-out forwards;
+}
+
+.animate-right.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: animate-right 0.8s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes animate-left {
+  0% {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes animate-right {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

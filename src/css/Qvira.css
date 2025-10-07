@@ -1,0 +1,650 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+.sectionQviraTop {
+    padding: 4rem 0;
+    text-align: center;
+}
+.sectionQviraTop h1 {
+    font-size: 2.25rem;
+    color: var(--bgFontContents);
+    font-weight: bold;
+}
+.sectionQviraTop p {
+    font-size: 1.5rem;
+    color: var(--bgfontHome);
+    margin-bottom: 4rem;
+}
+.sectionQviraTop hr {
+    content: "";
+    border: none;
+    max-width: 500px;
+    margin: 0 auto;
+    height: 5px;
+    background-color: var(--bgHr);
+    margin-bottom: 4rem;
+    border-radius: 10px;
+}
+
+.introducingQvira {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.boxImgIntroducing img {
+    max-width: 1200px;
+}
+.containerInroducing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+}
+.textIntroducing {
+    text-align: left;
+    padding-right: 2rem;
+}
+.textIntroducing span {
+    font-weight: bold;
+}
+
+.sectionQviraMid {
+    background-color: var(--bgContents4);
+    padding: 4rem 0;
+}
+.titleQvira h1 {
+    text-align: center;
+    color: var(--bgFontContents);
+    font-size: 2.5rem;
+    padding-bottom: 4rem;
+    font-weight: bold;
+}
+.contentList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+}
+.boxContentQviraMid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+.boxImgQiviraMid {
+    max-width: 260px;
+}
+.boxImgQiviraMid img {
+    width: 100%;
+}
+.boxTextQviraMid h1 {
+    padding: 3rem 0;
+    font-size: 2.5rem;
+    color: var(--bgFontContents);
+    text-align: center;
+    font-weight: bold;
+}
+.boxTextQviraMid p {
+    font-size: 1.5rem;
+    color: var(--bgfontHome);
+    text-align: center;
+}
+
+
+.sectionQviraBottom {
+    padding: 4rem 0;
+}
+.containerQviraBottom {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+.titleQviraBottom {
+    text-align: center;
+    padding: 4rem 0;
+}
+.qviraBottomlist {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 0;
+    gap: 4rem;
+}
+.titleQviraBottom h1 {
+    font-size: 3rem;
+    color: var(--bgFontContents);
+    font-weight: bold;
+}
+.qviraBottomlist img {
+    max-width: 1122px;
+}
+.boxtextQviraBottom h1,
+.boxtextQviraBottomList h1 {
+    font-size: 2.5rem;
+    color: var(--bgFontContents);
+    font-weight: bold;
+}
+.boxtextQviraBottom p,
+.boxtextQviraBottomList p {
+    font-size: 1.5rem;
+    color: var(--bgFontContents);
+}
+.boxtextQviraBottom {
+    margin-right: 6rem;
+    width: 100%;
+}
+.boxtextQviraBottomList {
+    margin-left: 6rem;
+    width: 100%;
+}
+
+.qviraBottomGridList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end;
+    gap: 2rem;
+    padding: 4rem;
+}
+.gridList {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    text-align: center;
+}
+.gridList img {
+    max-width: 268px;
+}
+.gridList h1 {
+    font-size: 28px;
+    color: var(--bgFontContents);
+    font-weight: bold;
+}
+.gridList p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+.contentVideoBottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    position: relative;
+}
+.contentVideoBottom video {
+    max-width: 1200px;
+}
+
+@media (min-width: 1400px) {
+    .qvira {
+        margin-top: 0;
+    }
+    .sectionQviraTop {
+        padding: 4rem 0;
+    }
+    .containerInroducing {
+        flex-wrap: nowrap;
+        gap: 4rem;
+    }
+    .boxImgIntroducing img {
+        max-width: 800px;
+    }
+    .contentList {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .boxImgQiviraMid {
+        max-width: 260px;
+    }
+    .boxTextQviraMid p {
+        font-size: 1.5rem;
+    }
+    .titleQviraBottom {
+        padding: 4rem 0;
+    }
+    .qviraBottomlist {
+        flex-wrap: nowrap;
+        gap: 4rem;
+        padding: 3rem 0;
+    }
+    .boxtextQviraBottom {
+        margin-right: 6rem;
+    }
+    .boxtextQviraBottom h1, .boxtextQviraBottomList h1,
+    .boxtextQviraBottom p, .boxtextQviraBottomList p {
+        text-align: left;
+    }
+    .boxtextQviraBottomList {
+        margin-left: 6rem;
+    }
+    .qviraBottomGridList {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 4rem;
+    }
+}
+
+@media (max-width: 1800px) {
+    .sectionQviraTop h1 {
+        font-size: 1.8rem;
+    }
+    .boxTextQviraMid h1 {
+        font-size: 2rem;
+        padding: 1rem 0;
+    }
+    .sectionQviraTop hr {
+        margin: 4rem auto;
+        height: 3px;
+    }
+    .textIntroducing span {
+        font-size: 1.5rem;
+    }
+    .boxTextQviraMid p {
+        font-size: 1.35rem;
+    }
+    .titleQvira h1,
+    .titleQviraBottom h1,
+    .boxtextQviraBottom h1, .boxtextQviraBottomList h1 {
+        font-size: 2rem;
+    }
+    .boxImgQiviraMid {
+        max-width: 150px;
+    }
+    .qviraBottomlist img {
+        max-width: 800px;
+    }
+    .textIntroducing span, .boxTextQviraMid p, .boxtextQviraBottom p, .boxtextQviraBottomList p, .gridList h1, .gridList p {
+        font-size: 1.35rem;
+    }
+    .gridList img {
+        max-width: 300px;
+    }
+    .qviraBottomGridList {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .qvira {
+        margin-top: 10rem;
+    }
+    .sectionQviraTop h1 {
+        font-size: 2.25rem;
+    }
+    .containerInroducing {
+        flex-wrap: wrap;
+    }
+    .boxImgIntroducing img {
+        max-width: 100%;
+    }
+    .sectionQviraTop p {
+        font-size: 1.5rem;
+        margin-bottom: 0;
+    }
+    .qviraBottomlist {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+    .qviraBottomlistCenter {
+        flex-wrap: wrap-reverse;
+    }
+    .textIntroducing {
+        text-align: center;
+        padding-right: 0;
+        padding: 0 1rem;
+    }
+    .sectionQviraBottom {
+        padding: 0;
+    }
+    .gridList p {
+        font-size: 0.8rem;
+    }
+    .sectionQviraTop hr {
+        max-width: 500px;
+        margin-bottom: 4rem;
+    }
+    .titleQvira h1 {
+        font-size: 2.5rem;
+    }
+    .boxTextQviraMid p {
+        font-size: 0.8rem;
+    }
+    .boxTextQviraMid h1 {
+        font-size: 1.8rem;
+        padding: 1rem 0;
+    }
+    .qviraBottomlist img {
+        max-width: 100%;
+    }
+    .contentList {
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+ .boxtextQviraBottom p,
+    .boxtextQviraBottomList p {
+        font-size: 1.5rem;
+    }
+    .boxtextQviraBottom h1, .boxtextQviraBottomList h1 {
+        font-size: 1.8rem;
+    }
+    .gridList img {
+        max-width: 100%;
+    }
+    .gridList h1 {
+        font-size: 1.75rem;
+    }
+    .textIntroducing span, .boxtextQviraBottom p, .boxtextQviraBottomList p, .gridList h1 {
+        font-size: 1.1rem;
+    }
+    .boxtextQviraBottom,
+    .boxtextQviraBottomList {
+        text-align: center;
+        margin: 0;
+    }
+    .titleQviraBottom {
+        padding: 1rem 0;
+    }
+}
+@media (max-width: 500px) {
+    .qvira {
+        margin-top: 10rem;
+    }
+    .sectionQviraTop {
+        padding: 1rem;
+    }
+    .sectionQviraTop h1 {
+        font-size: 1.25rem;
+    }
+    .sectionQviraTop p {
+        font-size: 0.8rem;
+        margin-bottom: 0;
+    }
+    .textIntroducing span,
+    .boxTextQviraMid p,
+    .boxtextQviraBottom p, .boxtextQviraBottomList p,
+    .gridList h1,
+    .gridList p {
+        font-size: 0.8rem;
+    }
+    .sectionQviraTop hr {
+        max-width: 250px;
+        margin: 1rem auto;
+    }
+    .containerInroducing {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    .boxImgQiviraMid img {
+        width: 150px;
+    }
+    .boxImgIntroducing img {
+        max-width: 100%;
+    }
+    .sectionQviraMid {
+        padding: 1rem 0;
+    }
+    .titleQvira h1 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        padding-bottom: 0;
+    }
+    .contentList,
+    .qviraBottomGridList {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .boxImgQiviraMid,
+    .qviraBottomlist img {
+        max-width: 100%;
+    }
+    .sectionQviraBottom {
+        padding: 0;
+    }
+    .boxTextQviraMid h1 {
+        font-size: 1.5rem;
+        padding: 0.5rem 0;
+    }
+    .titleQviraBottom {
+        padding: 1rem 0;
+    }
+    .qviraBottomlist {
+        flex-wrap: wrap;
+        padding: 0;
+        gap: 1rem;
+    }
+    .titleQviraBottom h1 {
+        font-size: 1.5rem;
+    }
+    .qviraBottomlistCenter {
+        flex-wrap: wrap-reverse;
+    }
+    .boxtextQviraBottomList {
+        margin-left: 0;
+    }
+    .boxtextQviraBottom h1, .boxtextQviraBottomList h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .boxtextQviraBottom p,
+    .boxtextQviraBottomList p {
+        text-align: center;
+    }
+    .boxtextQviraBottom {
+        margin-right: 0;
+    }
+    .qviraBottomGridList {
+        padding: 1rem;
+        gap: 1rem;
+    }
+    .textIntroducing {
+        padding: 0 1rem;
+    }
+    .contentVideoBottom {
+        padding: 2rem;
+    }
+}
+
+
+
+
+@media (min-width: 1700px) {
+    .boxImgIntroducing img {
+        max-width: 1200px;
+    }
+    .qviraBottomlist img {
+        max-width: 1122px;
+    }
+}
+
+
+/* 
+@media screen and (max-width: 1600px) {
+    .sectionQviraTop h1 {
+        font-size: 2rem;
+    }
+    .sectionQviraTop p {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+    }
+    .boxImgIntroducing img {
+        max-width: 750px;
+    }
+    .titleQvira h1 {
+        padding-bottom: 2rem;
+        font-size: 2.25rem;
+    }
+    .boxTextQviraMid h1 {
+        padding: 1.5rem 0;
+        font-size: 2rem;
+    }
+    .boxTextQviraMid p {
+        font-size: 1.25rem;
+    }
+    .boxImgQiviraMid {
+        max-width: 200px;
+    }
+    .titleQviraBottom h1 {
+        font-size: 2.5rem;
+    }
+    .qviraBottomlist img {
+        max-width: 900px;
+    }
+    .boxtextQviraBottom h1, .boxtextQviraBottomList h1 {
+        font-size: 2rem;
+    }
+    .boxtextQviraBottom p, .boxtextQviraBottomList p {
+        font-size: 1.2rem;
+    }
+    .gridList h1 {
+        font-size: 22px;
+    }
+    .gridList p {
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 1500px) {
+    .containerInroducing {
+        width: 100%;
+    }
+    .boxImgIntroducing img {
+        max-width: 800px;
+    }
+    .boxImgQiviraMid {
+        max-width: 200px;
+    }
+    .qviraBottomlist img {
+        max-width: 900px;
+    }
+   
+}
+
+@media screen and (max-width: 1366px) {
+    
+    
+    .containerInroducing {
+        flex-wrap: wrap;
+    }
+    .boxImgIntroducing {
+        width: 100%;
+    }
+    .textIntroducing {
+        padding: 0 2rem;
+    }
+    .qviraBottomlist {
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+    .qviraBottomlistCenter {
+        flex-wrap: wrap-reverse;
+    }
+    .imgQvira {
+        justify-content: center;
+    }
+    .qviraBottomGridList {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .boxTextQviraMid h1 {
+        font-size: 2rem;
+    }
+    .boxTextQviraMid p {
+        font-size: 1.5rem;
+    }
+    .boxImgQiviraMid {
+        max-width: 200px;
+    }
+    .qviraBottomGridList {
+        padding: 0;
+    }
+    .titleQviraBottom {
+        padding: 0;
+    }
+    .sectionQviraTop h1 {
+        font-size: 2rem;
+    }
+    .sectionQviraTop p {
+        font-size: 1.25rem;
+        margin-bottom: 0;
+    }
+    .boxtextQviraBottom {
+        margin-right: 0;
+        width: 100%;
+        text-align: center;
+    }
+    .boxtextQviraBottomList {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+    .contentList {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media screen and (max-width: 1366px) {
+    .qvira {
+        margin-top: 10rem;
+    }
+    .boxImgIntroducing img {
+        max-width: 750px;
+    }
+    .contentVideoBottom video {
+        max-width: 750px;
+    }
+    .qviraBottomlist img {
+        max-width: 750px;
+    }
+    .boxTextQviraMid p {
+        font-size: 1.25rem;
+    }
+    .boxtextQviraBottom h1, 
+    .boxtextQviraBottomList h1 {
+        font-size: 2rem;
+    }
+    .boxtextQviraBottom p,
+    .boxtextQviraBottomList p {
+        font-size: 1.25rem;
+    }
+    .gridList h1,
+    .gridList p {
+        font-size: 1rem;
+    }
+}
+@media screen and (max-width: 500px) {
+    .boxImgIntroducing img,
+    .contentVideoBottom video,
+    .qviraBottomlist img{
+        max-width: 350px;
+    }
+    .contentList,
+    .qviraBottomGridList {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1rem;
+    }
+    .sectionQviraTop {
+        padding: 2rem 0;
+    }
+    .sectionQviraTop h1 {
+        font-size: 1.8rem;
+    }
+    .sectionQviraTop p {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    .titleQvira {
+        padding-bottom: 1rem;
+    }
+    .boxTextQviraMid h1 {
+        padding: 1rem 0;
+        font-size: 1.7rem;
+    }
+    .boxtextQviraBottom h1, .boxtextQviraBottomList h1 {
+        font-size: 1.7rem;
+    }
+    .boxtextQviraBottom p, .boxtextQviraBottomList p {
+        font-size: 1rem;
+    }
+    .boxTextQviraMid p {
+        font-size: 1rem;
+    }
+} */

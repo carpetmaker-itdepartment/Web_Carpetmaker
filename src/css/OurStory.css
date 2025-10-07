@@ -1,0 +1,39 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+.boxOur {
+    padding: 5rem 0;
+    background-color: rgba(216, 216, 216, 0.19);
+}
+.sectionContentBottom {
+    padding: 8.75rem 0;
+}
+.detailMid img {
+    width: 100%;
+}
+.listGrid {
+    padding: 0 1rem;
+}
+
+/* @media screen and (max-width: 1500px) {
+    
+    .linkReadMore {
+        padding: 0;
+    }
+}
+@media screen and (max-width: 1366px) {
+    .ourStoryContent {
+        margin-top: 10rem;
+    }
+    .detail p {
+        font-size: 1rem;
+    }
+    .block-wrapper {
+        max-width: calc(100% - 30px);
+    }
+} */

@@ -1,0 +1,575 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+.boxEventNEW {
+    margin-top: 7rem;
+    background-color: var(--bgContents4);
+}
+.boxTextandImageNEW {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+.boxTextEvents2New {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-left: 10rem;
+}
+.boxTextEvents2New h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-size: 3.2rem;
+}
+.boxTextEvents2New h2 {
+    font-family: "Cinzel";
+    font-size: 1.875rem;
+    margin-bottom: 4rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+.boxTextEvents2New p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.boxTextEvents2New img {
+    max-width: 1064px;
+    max-height: 800px;
+}
+/*-----------------------------------------------*/
+.boxEventNEW2 {
+    margin-top: 7rem;
+}
+.boxTextandImageNEW2 {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 4rem;
+}
+.boxTextEvents2New2 {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-left: 2rem;
+}
+.boxTextEvents2New2 h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-size: 3.2rem;
+}
+.boxTextEvents2New2 h2 {
+    font-family: "Cinzel";
+    font-size: 1.9rem;
+    margin-bottom: 4rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+.boxTextEvents2New2 p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.boxTextEvents2New2 img {
+    max-width: 1064px;
+    max-height: 800px;
+}
+.boxtitleEvent3 h2 {
+    font-family: "Cinzel";
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+
+
+.boxEvent1 {
+   padding: 4rem 0; 
+}
+.boxEvent2 {
+    background-color: var(--bgContents4);
+}
+.boxTextandImage {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 4rem;
+    align-items: center;
+}
+.boxTextEvents1 {
+    margin-right: 10rem;
+}
+.boxTextandImage img {
+    max-width: 1000px;
+    max-height: 600px;
+    margin: 0 auto;
+}
+.boxTextEvents1 h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-size: 3.2rem;
+}
+.boxTextEvents1 h2 {
+    font-family: "Cinzel";
+    font-size: 1.875rem;
+    margin-bottom: 4rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+.boxTextEvents1 p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+
+.boxTextandImage2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+.boxTextEvents2  {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-left: 16rem;
+}
+.boxTextEvents2 h1 {
+    color: var(--bgFontContents);
+    font-size: 2.6rem;
+    margin-bottom: 1rem;
+    font-family: "Cinzel";
+    font-weight: normal;
+}
+.boxTextEvents2 p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.boxTextandImage2 img {
+    max-width: 1003px;
+    max-height: 752px;
+}
+
+.boxtitleEvent3 {
+    padding: 4rem 0;
+    text-align: center;
+}
+.boxtitleEvent3 p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.boxImageEvent3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1600px;
+    margin: 0 auto;
+}
+.boxImageEvent3 img {
+    max-width: 500px;
+    max-height: 500px;
+}
+
+.containerEvents hr {
+    max-width: 500px;
+    height: 3px;
+    margin: 6rem auto;
+    background-color: var(--bgHr);
+    border: none;
+}
+
+.boxEvent4 {
+    background-color: var(--bgContents4);
+}
+.boxTextandImage4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+.boxTextEvents4  {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-left: 16rem;
+}
+.boxTextEvents4 h1 {
+    /* text-transform: uppercase; */
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-size: 3.2rem;
+}
+.boxTextEvents4 h2 {
+    /* text-transform: uppercase; */
+    font-family: "Cinzel";
+    font-size: 1.8rem;
+    margin-bottom: 4rem;
+    font-weight: normal;
+    color: var(--bgFontContents);
+}
+.boxTextEvents4 p {
+    font-size: 1.5rem;
+    color: var(--bgFontContents);
+}
+.boxTextandImage4 img {
+    max-width: 1003px;
+    max-height: 752px;
+}
+
+.boxEvent5 {
+    padding: 6rem 0;
+}
+.boxTextandImage5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6rem;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+.boxTextandImage5 img {
+    max-width: 1000px;
+    max-height: 668px;
+}
+.boxTextEvents5 {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.boxTextEvents5 h1 {
+    font-size: 2.6rem;
+    color: var(--bgFontContents);
+    margin-bottom: 1rem;
+    font-family: "Cinzel";
+    font-weight: normal;
+}
+.boxTextEvents5 p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+
+@media (min-width: 300px) {
+    .Events {
+        margin-top: 10rem;
+    }
+    .boxEvent1,
+    .boxtitleEvent3,
+    .boxEvent5 {
+        padding: 2rem 0;
+    }
+    .boxTextandImage {
+        flex-wrap: wrap;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+    .boxTextEvents1 h1,
+    .boxTextEvents4 h1 {
+        font-size: 2.5rem;
+    }
+    .boxTextEvents5 h1 {
+        font-size: 1.8rem;
+    }
+    .boxTextEvents1 h2,
+    .boxTextEvents4 h2 {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents1 p,
+    .boxTextEvents2 p,
+    .boxtitleEvent3 p,
+    .boxTextEvents4 p,
+    .boxTextEvents5 p {
+        font-size: 1rem;
+    }
+    .boxTextandImage2, .boxTextandImageNEW {
+        flex-wrap: wrap-reverse;
+        gap: 2rem;
+    }
+    .boxTextEvents2,
+    .boxTextEvents4,
+    .boxTextEvents5,
+    .boxTextEvents2New {
+        width: 100%;
+        margin-left: 0;
+        padding: 1rem;
+    }
+    .boxTextEvents2 h1 {
+        font-size: 1.8rem;
+    }
+    .containerEvents hr {
+        max-width: 250px;
+        margin: 2rem auto;
+    }
+    .boxTextandImage4 {
+        flex-wrap: wrap-reverse;
+        gap: 2rem;
+    }
+    .boxTextandImage5 {
+        flex-wrap: wrap-reverse;
+        gap: 2rem;
+    }
+}
+@media (min-width: 700px) {
+    .boxTextandImage img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .boxTextEvents1 {
+        text-align: center;
+        width: 100%;
+        margin-right: 0;
+    }
+    .boxTextEvents1 h1, .boxTextEvents4 h1 {
+        font-size: 3.2rem;
+    }
+    .boxTextEvents1 h2, .boxTextEvents4 h2 {
+        font-size: 1.875rem;
+    }
+    .boxTextEvents1 p, .boxTextEvents2 p, .boxtitleEvent3 p, .boxTextEvents4 p, .boxTextEvents5 p {
+        font-size: 1.75rem;
+    }
+    .boxTextEvents2 h1 {
+        font-size: 2.6rem;
+        text-align: center;
+    }
+    .boxTextEvents2, .boxTextEvents4, .boxTextEvents5 {
+        max-width: 100%;
+    }
+    .boxTextEvents2 p {
+        text-align: center;
+    }
+    .boxTextandImage2 img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .containerEvents hr {
+        max-width: 500px;
+        margin: 6rem auto;
+    }
+    .boxTextEvents4 {
+        text-align: center;
+    }
+    .boxTextEvents5 h1 {
+        font-size: 2.6rem;
+    }
+}
+@media (min-width: 1400px) {
+    .Events {
+        margin-top: 0;
+    }
+    .boxTextandImage {
+        flex-wrap: nowrap;
+        justify-content: space-around;
+    }
+    .boxTextandImage img {
+        max-width: 1000px;
+        max-height: 600px;
+    }
+    .boxTextEvents1 {
+        width: unset;
+    }
+    .boxTextEvents1 h1,
+    .boxTextEvents1 h2,
+    .boxTextEvents1 p,
+    .boxTextEvents2 h1,
+    .boxTextEvents2 p,
+    .boxTextEvents4 h1,
+    .boxTextEvents4 h2,
+    .boxTextEvents4 p {
+        text-align: left;
+    }
+    .boxTextandImage2,
+    .boxTextandImage4,
+    .boxTextandImageNEW{
+        flex-wrap: nowrap;
+    }
+    .boxTextandImage5  {
+        flex-wrap: nowrap;
+        gap: 6rem;
+    }
+    .boxTextandImage2 img {
+        max-width: 1003px;
+        max-height: 752px;
+    }
+    .boxTextEvents2,
+    .boxTextEvents4,
+    .boxTextEvents2New {
+        max-width: 700px;
+        margin-left: 5rem;
+    }
+    .boxtitleEvent3 {
+        padding: 4rem 0;
+    }
+    .boxTextEvents5{
+        max-width: 800px;
+    }
+    .boxEvent1, .boxtitleEvent3, .boxEvent5 {
+        padding: 6rem 0;
+    }
+}
+
+@media (max-width: 1800px) {
+    .boxTextandImage {
+        justify-content: center;
+    }
+    .boxTextEvents1 h1, .boxTextEvents4 h1 {
+        font-size: 2.8rem;
+    }
+    .boxTextEvents4 h2 {
+        font-size: 1.5rem;
+    }
+    .boxtitleEvent3 h2 {
+        margin-top: 4rem;
+    }
+    .boxTextEvents1 p, .boxTextEvents2 p, .boxtitleEvent3 p, .boxTextEvents4 p, .boxTextEvents5 p, .boxTextEvents2New p, .boxTextEvents2New2 p {
+        font-size: 1.35rem;
+    }
+    .boxTextEvents2 h1,
+    .boxTextEvents5 h1,
+    .boxTextEvents2New h1 {
+        font-size: 2rem;
+    }
+    .boxtitleEvent3 {
+        padding: 2rem 0;
+        padding-top: 2rem;
+    }
+    .boxTextandImage4 img {
+        max-height: 600px;
+        max-width: 100%;
+    }
+    .boxTextEvents4 {
+        max-width: 550px;
+    }
+    .boxTextEvents5 {
+        max-width: 650px;
+    }
+
+}
+@media (max-width: 1200px) {
+    .boxTextEvents2New2 {
+        max-width: 100%;
+        text-align: center;
+    }
+    .boxTextEvents4 {
+        margin: 0 auto;
+    }
+    .boxTextandImage4 img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .boxTextEvents2New h2 {
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents2New h1 {
+        font-size: 2.8rem;
+    }
+    .boxTextEvents2New p {
+        font-size: 1.35rem;
+    }
+    .boxTextEvents2New {
+        text-align: center;
+        max-width: 100%;
+    }
+    .boxEvent3 {
+        padding: 0 1rem;
+    }
+    .boxTextandImage4 {
+        padding: 0 1rem;
+    }
+    .boxTextEvents5 {
+        max-width: 100%;
+    }
+    .boxTextEvents5 h1 {
+        text-align: center;
+    }
+    .boxTextEvents5 p {
+        text-align: center;
+    }
+    .boxTextandImage5 img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .boxTextandImage5 {
+        padding: 0 1rem;
+    }
+    .boxEventNEW {
+        margin-top: 3rem;
+        padding: 0 1rem;
+    }
+    .boxEventNEW2 {
+        margin-top: 1.5rem;
+        padding: 0 1rem;
+    }
+    .boxTextandImageNEW2 {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .boxTextEvents2New2 h2 {
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+    .boxTextEvents2New2 p {
+        font-size: 1.35rem;
+    }
+    .boxtitleEvent3 h2 {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .boxTextEvents1 h1, .boxTextEvents4 h1 {
+        font-size: 2rem;
+    }
+    .boxTextEvents1 p, .boxTextEvents2 p, .boxtitleEvent3 p, .boxTextEvents4 p, .boxTextEvents5 p, .boxTextEvents2New p {
+        font-size: 1rem;
+    }
+    .boxTextEvents2 h1,
+    .boxTextEvents5 h1,
+    .boxTextEvents2New h1 {
+        font-size: 1.8rem;
+    }
+    .boxTextEvents1 h2, .boxTextEvents4 h2 {
+        font-size: 1.25rem;
+    }
+    .boxTextandImage4 img {
+        height: auto;
+    }
+    .boxTextEvents1 {
+        margin: 0;
+    }
+    .boxTextEvents2 h1,
+    .boxTextEvents2New h1 {
+        margin-bottom: 1rem;
+    }
+    .boxtitleEvent3 {
+        padding-top: 2rem;
+    }
+    .boxTextEvents5 h1 {
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents2New h2 {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+    }
+    .boxEventNEW {
+        margin-top: 1.5rem;
+    }
+    .boxEventNEW2{
+        margin-top: 2rem;
+    }
+    .boxTextandImageNEW2 {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1.25rem;
+    }
+    .boxTextEvents2New2 h2 {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents2New2 p {
+        font-size: 1rem;
+    }
+    .boxtitleEvent3 h2 {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+}

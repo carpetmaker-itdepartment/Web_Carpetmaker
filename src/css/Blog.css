@@ -1,0 +1,212 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+.textTitleBlog h1 {
+    padding: 4rem 0;
+    color: #303B56;
+    letter-spacing: 13px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.blogPageList {
+    max-width: 1520px;
+    margin: auto;
+    padding: 0 5vw;
+}
+.blogGridList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.block-imageBlog {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 77%;
+    position: relative;
+}
+.block-imageBlog a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.block-imageBlog:hover .block-textBlog {
+    opacity: 1;
+    visibility: unset;
+}
+.block-textBlog {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.66);
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -o-transition: all 0.5s;
+    transition: all 0.5s;
+    -ms-transition: all 0.5s;
+}
+.titleBlog {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border: 2px solid #fff;
+    font-size: 20px;
+    letter-spacing: 10px;
+    font-family: "CSPrajad", serif;
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: 10%;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 20px;
+}
+
+.section-blog hr {
+    max-width: 1400px;
+    margin: 4rem auto ;
+}
+
+.sectionBlogNew {
+    max-width: 1520px;
+    margin: 0 auto;
+}
+.textTitleBlogNews h1 {
+    padding-bottom: 4rem;
+    color: #303B56;
+    letter-spacing: 13px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.domotex {
+    position: relative;
+    width: 100%;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.domotexImg {
+    padding-top: 68%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    width: 400px;
+    height: 270px;
+}
+.domotexImg a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.linkDomotex {
+    font-size: 1.9rem;
+    color: var(--bgFontContents);
+    padding-bottom: 2rem;
+    font-weight: bold;
+}
+.textDomotex span {
+    position: absolute;
+    bottom: -10%;
+    left: 0;
+    width: 100%;
+    background-color: #303B56;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    letter-spacing: 4px;
+    font-size: 16px;
+    text-transform: uppercase;
+    height: 0;
+    transition: .5s ease-in-out;
+    cursor: pointer;
+}
+.domotexImg:hover span  {
+    height: 25%;
+}
+.contentBlogList {
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 4rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+.domotex {
+    width: fit-content;
+}
+.domotexText div {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.linkReadMoreBlog {
+    color: var(--bgFontContents);
+    font-size: 1.25rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.domotexText p {
+    color: var(--bgfontHome);
+}
+/* 
+@media screen and (max-width: 800px) {
+    .blog {
+        margin-top: 10rem;
+    }
+    .sectionBlogNew {
+        padding: 0 1rem;
+    }
+    .titleBlog {
+        font-size: 0.8rem;
+    }
+}
+@media screen and (max-width: 500px) {
+    .contentBlogList {
+        flex-direction: column;
+    }
+    .domotexImg {
+        width: 350px;
+        height: auto;
+    }
+    .titleBlog {
+        font-size: 1rem;
+    }
+    .blogGridList {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .contentBlogList {
+        gap: 1rem;
+    }
+    .linkDomotex {
+        padding-bottom: 1rem;
+    }
+    .block-textBlog {
+        opacity: 1;
+        visibility: unset;
+    }
+} */

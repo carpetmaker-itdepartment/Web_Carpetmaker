@@ -1,0 +1,7 @@
+.textDomotex p {
+    position: relative;
+}
+sub {
+    position: absolute;
+    top: 20%;
+}

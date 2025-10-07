@@ -1,0 +1,201 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+.containerALFTextTop {
+    max-width: 1600px;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 4rem;
+}
+.containerALFTextTop h1 {
+    font-size: 2.25rem;
+    color: var(--bgFontContents);
+    font-weight: bold;
+}
+.containerALFTextTop p {
+    color: var(--bgfontHome);
+    font-size: 28px;
+}
+.containerALFTextTop hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 0 auto;
+    margin-bottom: 6rem;
+    background-color: var(--bgHr);
+}
+.boxImageTextALFTop img {
+    max-width: 850px;
+}
+.containerALFMid {
+    background-color: var(--bgContents4);
+
+}
+.customDesignALF {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+.flexCustomDesign {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.textCustomALF {
+    text-align: right;
+}
+.textCustomALF h1 {
+    font-size: 42px;
+    color: var(--bgFontContents);
+    font-weight: bold;
+}
+.textCustomALF p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+.boxImgCustomALF {
+    max-width: 800px;
+}
+.boxImgCustomALF img {
+    width: 100%;
+}
+
+.sectionALFBottom {
+    padding: 4rem 0;
+    text-align: center;
+}
+.sectionALFBottom h1 {
+    font-size: 42px;
+    color: var(--bgFontContents);
+    margin-bottom: 4rem;
+    font-weight: bold;
+}
+.sectionALFBottom p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+
+
+@media (min-width: 1400px) {
+    .alfresco {
+        margin-top: 0;
+    }
+    .boxImageTextALFTop img {
+        max-width: 850px;
+    }
+    .containerALFTextTop hr {
+        max-width: 500px;
+        margin-bottom: 6rem;
+    }
+    .customDesignALF, .sectionALFBottom {
+        padding: 4rem 0;
+    }
+    .flexCustomDesign {
+        flex-wrap: nowrap;
+        gap: 4rem;
+    }
+    .textCustomALF {
+        text-align: right;
+    }
+    .sectionALFBottom h1 {
+        margin-bottom: 4rem;
+    }
+}
+@media (max-width: 1800px) {
+    .containerALFTextTop h1,
+    .sectionALFBottom h1 {
+        font-size: 1.8rem;
+    }
+    .containerALFTextTop p,
+    .textCustomALF p,
+    .sectionALFBottom p {
+        font-size: 1.35rem;
+    }
+    .containerALFTextTop hr {
+        margin-bottom: 3rem;
+    }
+    .textCustomALF h1 {
+        font-size: 1.8rem;
+        min-height: 50px;
+    }
+}
+@media (max-width: 1200px) {
+    .alfresco {
+        margin-top: 10rem;
+    }
+    .containerALFTextTop h1, .textCustomALF h1, .sectionALFBottom h1 {
+        font-size: 1.8rem;
+    }
+    .containerALFTextTop p, .textCustomALF p, .sectionALFBottom p {
+        font-size: 1rem;
+    }
+    .sectionALFBottom h1 {
+        margin-bottom: 1rem;
+    }
+    .boxImgCustomALF {
+        max-width: 100%;
+    }
+    .textCustomALF {
+        text-align: center;
+        width: 100%;
+        padding-top: 2rem;
+    }
+    .flexCustomDesign {
+        flex-wrap: wrap-reverse;
+    }
+    .boxImageTextALFTop img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    .alfresco {
+        margin-top: 10rem;
+    }
+    .containerALFTextTop h1,
+    .textCustomALF h1,
+    .sectionALFBottom h1 {
+        font-size: 1.2rem;
+        min-height: 15px;
+    }
+    .containerALFTextTop p,
+    .textCustomALF p,
+    .sectionALFBottom p {
+        font-size: 0.8rem;
+    }
+    .containerALFTextTop hr {
+        max-width: 250px;
+        margin-bottom: 0;
+        /* margin-bottom: 2rem; */
+    }
+    .boxImageTextALFTop img {
+        max-width: 100%;
+    }
+    .containerALFTextTop {
+        padding: 0 1rem;
+        padding-bottom: 2rem;
+    }
+    .containerALFMid {
+        padding: 0 0.5rem;
+    }
+    .flexCustomDesign {
+        flex-wrap: wrap-reverse;
+    }
+    .textCustomALF {
+        text-align: center;
+        padding-top: 1rem;
+        width: 100%;
+    }
+    .customDesignALF,
+    .sectionALFBottom {
+        padding: 2rem 1rem;
+    }
+    .sectionALFBottom h1 {
+        margin-bottom: 1rem;
+    }
+}

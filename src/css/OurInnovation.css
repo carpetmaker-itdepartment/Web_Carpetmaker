@@ -1,0 +1,295 @@
+/* :root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+} */
+ 
+.sectionInnovationTop {
+    padding: 6rem 0;
+    padding-bottom: 2rem;
+    text-align: center;
+    color: var(--bgFontContents);
+}
+.sectionInnovationTop p {
+    font-size: 1.5rem;
+}
+.sectionInnovationTop hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 6rem auto;
+    background-color: var(--bgHr);
+}
+.sectionInnovationTop h3 {
+    font-size: 2.25rem;
+}
+
+/* ----- */
+.sectionInnovationBottom {
+    padding: 4rem 0;
+}
+.sectionInnovationBottom .contianerGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    align-items: start;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+.contentImgTextinnovation {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    gap: 3rem;
+}
+.contentImgTextinnovation h1 {
+    margin-bottom: 2rem;
+    font-size: 2.25rem;
+    font-weight: bold;
+    color: var(--bgFontContents);
+}
+.contentImgTextinnovation p {
+    font-size: 1.25rem;
+    color: var(--bgFontContents);
+}
+.contianerGrid img {
+    width: 100%;
+}
+.boxImgInnovation {
+    max-width: 600px;
+    max-height: 740px;
+}
+
+/* ----- */
+.sectionFooterInnovation {
+    padding: 4rem 0;
+    background-color: var(--bgContents4);
+    text-align: center;
+}
+.sectionFooterInnovation h1 {
+    color: var(--bgFontContents);
+    font-size: 2.25rem;
+    letter-spacing: 1px;
+    font-weight: normal;
+}
+.sectionFooterInnovation p {
+    font-size: 1.25rem;
+    color: var(--bgFontContents);
+}
+.textinsecon {
+    display: none;
+}
+
+
+@media (min-width: 1400px) {
+    .innovation {
+        margin-top: 0;
+    }
+    .sectionInnovationTop,
+    .sectionInnovationBottom {
+        padding: 6rem 0;
+    }
+    .sectionInnovationTop h3 {
+        font-size: 2.25rem;
+    }
+    .sectionInnovationBottom .contianerGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 1800px) {
+    .sectionInnovationTop {
+        padding: 0;
+        padding-top: 4rem;
+    }
+    .sectionInnovationTop p {
+        font-size: 1.25rem;
+    }
+    .sectionInnovationTop h3,
+    .sectionFooterInnovation h1 {
+        font-size: 1.8rem;
+    }
+    .contentImgTextinnovation h1 {
+        font-size: 2rem;
+    }
+}
+@media (max-width: 1200px) {
+    .innovation {
+        margin-top: 10rem;
+    }
+    .sectionInnovationTop p {
+        font-size: 1.25rem;
+        padding: 0 1rem;
+    }
+    .sectionInnovationTop hr {
+        max-width: 500px;
+        margin: 2rem auto;
+    }
+    .contentImgTextinnovation h1 {
+        font-size: 1.8rem;
+    }
+    .contentImgTextinnovation p {
+        font-size: 1rem;
+    }
+    .textinsecon {
+        display: block;
+    }
+    .textinfirst {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .textinsecon {
+        display: block;
+    }
+    .innovation {
+        margin-top: 10rem;
+    }
+    .sectionInnovationTop,
+    .sectionInnovationBottom {
+        padding: 0;
+    }
+    
+    .sectionInnovationTop p {
+        padding: 0 1rem;
+        padding-top: 2rem;
+    }
+    .sectionInnovationTop p,
+    .contentImgTextinnovation p {
+        font-size: 0.8rem;
+    }
+    .contentImgTextinnovation h1 {
+        margin-bottom: 1rem;
+    }
+    .sectionInnovationTop hr {
+        max-width: 250px;
+        margin: 2rem auto;
+    }
+    .sectionInnovationTop h3,
+    .contentImgTextinnovation h1,
+    .sectionFooterInnovation h1 {
+        font-size: 1.35rem;
+    }
+    .sectionInnovationTop h3 {
+        padding: 0 1rem;
+        padding-bottom: 1rem;
+    }
+    .sectionInnovationBottom .contianerGrid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .boxImgInnovation {
+        margin: 0 auto;
+    }
+    .contentImgTextinnovation {
+        padding: 1rem;
+        gap: 1rem;
+    }
+    .sectionFooterInnovation p {
+        font-size: 1rem;
+    }
+    .sectionFooterInnovation {
+        padding: 1rem;
+    }
+    
+}
+
+/* @media screen and (max-width: 1600px) {
+    .sectionInnovationTop {
+        padding: 4rem 0;
+    }
+    .sectionInnovationTop hr {
+        margin: 4rem auto;
+    }
+    .sectionInnovationTop h3,
+    .contentImgTextinnovation h1 {
+        font-size: 2rem;
+    }
+    .contentImgTextinnovation h1 {
+        margin-bottom: 1rem;
+    }
+    .sectionInnovationBottom {
+        padding: 2rem 0;
+    }
+    .contentImgTextinnovation p {
+        font-size: 1rem;
+    }
+    .contentImgTextinnovation {
+        gap: 1rem;
+    }
+    .sectionFooterInnovation h1 {
+        font-size: 2rem;
+    }
+    .sectionFooterInnovation {
+        padding: 2rem 0;
+    }
+    .sectionInnovationTop h3, .contentImgTextinnovation h1 {
+        font-size: 1.8rem;
+    }
+    .sectionInnovationTop h3, .contentImgTextinnovation h1 {
+        font-size: 1.5rem;
+    }
+    .sectionFooterInnovation h1 {
+        font-size: 1.75rem;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .sectionInnovationTop p {
+        font-size: 1.25rem;
+    }
+    .sectionInnovationTop {
+        padding: 2rem 0;
+    }
+    .sectionInnovationTop hr {
+        margin: 2rem auto;
+    }
+}
+@media screen and (max-width: 1366px) {
+    .innovation {
+        margin-top: 10rem;
+     }
+    .sectionInnovationTop p {
+        font-size: 1.2rem;
+    }
+    .sectionInnovationTop hr {
+        margin: 2rem auto;
+    }
+}
+@media screen and (max-width: 800px) {
+    .sectionInnovationTop p {
+        font-size: 1rem;
+    }
+    .contentImgTextinnovation p {
+        font-size: 1rem;
+    }
+    .sectionInnovationTop {
+        padding: 2rem 0;
+    }
+    .sectionInnovationTop hr {
+        margin: 2rem auto;
+    }
+}
+@media screen and (max-width: 500px) {
+    .sectionInnovationBottom .contianerGrid {
+       grid-template-columns: repeat(1, 1fr);
+       padding: 0 1rem;
+       gap: 2rem;
+    }
+    .sectionInnovationTop {
+        padding: 2rem 0;
+    }
+    .sectionInnovationTop hr {
+        margin: 2rem 0;
+    }
+    .sectionInnovationTop h3 {
+        font-size: 2rem;
+    }
+    .sectionInnovationBottom {
+        padding: 2rem 0;
+    }
+} */

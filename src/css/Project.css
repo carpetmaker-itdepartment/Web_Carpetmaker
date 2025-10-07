@@ -1,0 +1,298 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+.contentProjectTopBanner img {
+    width: 100%;
+    max-height: 600px;
+}
+.detailTopProject {
+    max-width: 1654px;
+    margin: 6rem auto;
+}
+.detailTop p {
+    text-align: center;
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+    font-style: normal;
+    letter-spacing: 2px;
+}
+.detailTopProject hr {
+    border: none;
+    height: 3px;
+    max-width: 500px;
+    margin: 6rem auto;
+    background-color: var(--bgHr);
+}
+.titleTopdetail h1 {
+    font-family: "Cinzel";
+    font-size: 3.3rem;
+    /* font-variant: small-caps; */
+    letter-spacing: 3px;
+    /* text-transform: uppercase; */
+    color: var(--bgFontContents);
+    font-weight: normal;
+    text-align: center;
+    margin: 6rem 0;
+}
+
+/* ---------------------------------- */
+.contentProjectMid {
+    padding: 4rem 0;
+    background-color: var(--bgContents4);
+}
+.containerProjectMid p {
+    text-align: center;
+    font-size: 1.75rem;
+    letter-spacing: 1.5px;
+    color: var(--bgFontContents);
+    font-weight: normal;
+    font-style: normal;
+}
+.gridContentProjectMid {
+    max-width: calc(100% - 222px);
+    margin: 4rem auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 108px;
+}
+.gridContentProjectMid div {
+    max-width: 420px;
+}
+.gridContentProjectMid img {
+    width: 100%;
+}
+
+/* ---------------------------------- */
+.contentProjectBottom {
+    padding: 6rem 0;
+}
+.containerProjectBottom {
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.detailProjectBottomTop,
+.detailProjectBottomBot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8rem;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+.detailProjectBottomTop img,
+.detailProjectBottomBot img {
+    max-width: 821px;
+}
+.textDetailProjectBottom h1 {
+    font-family: "Cinzel";
+    letter-spacing: 2px;
+    font-weight: normal;
+    font-size: 2.6rem;
+    text-transform: uppercase;
+    line-height: 1.5;
+    color: var(--bgFontContents);
+}
+.textDetailProjectBottom p {
+    font-size: 1.75rem;
+    letter-spacing: 1px;
+    color: var(--bgFontContents);
+}
+.textseccond {
+    display: none;
+}
+
+
+
+@media (max-width: 1800px) {
+    .detailTopProject {
+        margin: 4rem auto;
+    }
+    .detailTop p {
+        font-size: 1.25rem;
+    }
+    .detailTopProject hr {
+        margin: 3rem auto;
+    }
+    .titleTopdetail h1 {
+        font-size: 2.8rem;
+        margin: 3rem 0;
+    }
+    .containerProjectMid p,
+    .textDetailProjectBottom p {
+        font-size: 1.25rem;
+    }
+    .textDetailProjectBottom h1 {
+        font-size: 1.8rem;
+    }
+}
+@media (max-width: 1400px) {
+    .Projects {
+        margin-top: 10rem;
+    }
+}
+@media (max-width: 1300px) {
+    .Projects {
+        margin-top: 0rem;
+    }
+    .detailTop p {
+        font-size: 1.75rem;
+    }
+    .detailTopProject {
+        margin: 6rem auto;
+    }
+    .detailTopProject hr {
+        margin: 6rem auto;
+    }
+    .titleTopdetail h1 {
+        font-size: 3.3rem;
+        margin: 6rem 0;
+    }
+    .contentProjectMid {
+        padding: 4rem 0;
+    }
+    .containerProjectMid p {
+        letter-spacing: 1.5px;
+    }
+    .gridContentProjectMid {
+        gap: 108px;
+        max-width: calc(100% - 222px);
+        margin: 4rem auto;
+    }
+    .containerProjectBottom {
+        gap: 6rem;
+    }
+    .detailProjectBottomTop, .detailProjectBottomBot {
+        flex-wrap: nowrap;
+        gap: 8rem;
+    }
+    .detailProjectBottomTop img, .detailProjectBottomBot img {
+        max-width: 700px;
+    }
+}
+@media (max-width: 1200px) {
+    .Projects {
+        margin-top: 10rem;
+    }
+    .detailTopProject {
+        margin: 4rem auto;
+        padding: 0 3rem;
+    }
+    .detailTop p {
+        font-size: 1.15rem;
+        text-align: center;
+        letter-spacing: 1px;
+    }
+    .containerProjectMid p {
+        font-size: 1.25rem;
+        padding: 0 3rem;
+    }
+    .detailTopProject hr {
+        max-width: 500px;
+        margin: 2rem auto;
+    }
+    .titleTopdetail h1 {
+        font-size: 2.25rem;
+        margin: 2rem 0;
+    }
+    .contentProjectMid,
+    .contentProjectBottom {
+        padding: 2rem 0;
+    }
+    .containerProjectBottom {
+        gap: 2rem;
+    }
+    .detailProjectBottomTop, .detailProjectBottomBot {
+        flex-wrap: wrap;
+        gap: 4rem;
+    }
+    .detailProjectBottomTop {
+        flex-wrap: wrap-reverse;
+    }
+    .detailProjectBottomTop img, .detailProjectBottomBot img {
+        max-width: 100%;
+    }
+    .gridContentProjectMid {
+        max-width: calc(100% - 16px);
+        gap: 1rem;
+        margin: 2rem auto;
+    }
+    .textDetailProjectBottom h1 {
+        font-size: 2.25rem;
+    }
+    .textDetailProjectBottom p {
+        font-size: 1.25rem;
+    }
+    .textfrist {
+        display: none;
+    }
+    .textseccond {
+        display: block;
+    }
+}
+@media (max-width: 500px) {
+    .textseccond {
+        display: block;
+    }
+    .Projects {
+        margin-top: 10rem;
+    }
+    .detailTopProject {
+        margin: 2rem auto;
+    }
+    .detailTop p {
+        font-size: 0.8rem;
+        text-align: center;
+        letter-spacing: 0.4px;
+    }
+    .containerProjectMid p {
+        font-size: 0.8rem;
+        letter-spacing: 0.5px;
+    }
+    .detailTopProject hr {
+        max-width: 250px;
+        margin: 1rem auto;
+    }
+    .titleTopdetail h1 {
+        font-size: 1.5rem;
+        margin: 2rem 0;
+    }
+    .contentProjectMid,
+    .contentProjectBottom {
+        padding: 2rem 0;
+    }
+    .containerProjectBottom {
+        gap: 2rem;
+    }
+    .detailProjectBottomTop, .detailProjectBottomBot {
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+    .detailProjectBottomTop {
+        flex-wrap: wrap-reverse;
+    }
+    .detailProjectBottomTop img, .detailProjectBottomBot img {
+        max-width: 100%;
+    }
+    .gridContentProjectMid {
+        max-width: calc(100% - 16px);
+        gap: 1rem;
+        margin: 2rem auto;
+    }
+    .textDetailProjectBottom h1 {
+        font-size: 1.25rem;
+    }
+    .textDetailProjectBottom p {
+        font-size: 0.8rem;
+    }
+}

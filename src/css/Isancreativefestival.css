@@ -1,0 +1,543 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+p {
+    margin: 0;
+}
+
+.boxtitleEvent3 h2 {
+    font-family: "Cinzel";
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+
+
+.boxEvent1festival {
+   padding: 4rem 0; 
+}
+.boxEvent2festival {
+    background-color: var(--bgContents4);
+}
+.boxTextandImagefestival {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* รูปและข้อความขนาดเท่ากัน */
+    gap: 2rem;
+    align-items: stretch; /* ให้สูงเท่ากัน */
+}
+.boxTextEvents1festival {
+    height: 787px;
+}
+
+.imageEvents1festival img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* ครอบเต็มกรอบ */
+    border-radius: 8px;
+    height: 787px;
+    margin-left: 5rem;
+}
+
+.boxTextEvents1festival h2 {
+    font-family: "Cinzel";
+    font-size: 50px;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+
+.boxTextEvents1festival {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 787px;
+}
+.boxTextEvents1festival h3 {
+    font-family: "Cinzel";
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 4rem;
+    color: var(--bgFontContents);
+    font-weight: normal;
+}
+.boxTextEvents1festival p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+
+.boxTextandImage2festival {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+.boxTextEvents2festival  {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-left: 16rem;
+}
+.boxTextEvents2festival h1 {
+    color: var(--bgFontContents);
+    font-size: 42px;
+    margin-bottom: 1rem;
+    font-family: "Cinzel";
+    font-weight: normal;
+}
+.boxTextEvents2festival p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+.boxTextandImage2festival img {
+    max-width: 1003px;
+    max-height: 752px;
+}
+.boxEvent2festival2 {
+    margin-top: 4rem;
+}
+.boxTextandImage2festival2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+.boxTextEvents2festival2 {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-right: 10rem;
+}
+.boxTextEvents2festival2 h1 {
+    color: var(--bgFontContents);
+    font-size: 42px;
+    margin-bottom: 1rem;
+    font-family: "Cinzel";
+    font-weight: normal;
+}
+.boxTextEvents2festival2 p {
+    font-size: 28px;
+    color: var(--bgFontContents);
+}
+.boxTextandImage2festival2 img {
+    max-width: 1003px;
+    max-height: 752px;
+}
+
+
+
+.boxtitleEvent3festival {
+    padding: 4rem 0;
+    text-align: center;
+}
+.boxtitleEvent3festival p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+.boxImageEvent3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1600px;
+    margin: 0 auto;
+}
+.boxImageEvent3 img {
+    max-width: 500px;
+    max-height: 500px;
+}
+
+.imageFlex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.boxEventFestgrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 97px;
+}
+.boximagegrid {
+    width: 500px;
+    height: 500px;
+}
+
+.containerEventsfestival hr {
+    max-width: 500px;
+    height: 3px;
+    margin: 6rem auto;
+    background-color: var(--bgHr);
+    border: none;
+}
+
+.eventVideo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    position: relative;
+}
+.eventVideo video {
+    max-width: 1200px;
+    height: 646px;
+}
+.cover-imageevent {
+    height: 646px;
+    max-width: 1024px;
+    display: block;
+    cursor: pointer;
+    position: relative;
+}
+.play-button {
+    font-size: 150px;
+    position: absolute;
+    color: white;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+
+/*-----------------*/
+@media screen and (max-width: 1700px) {
+    .boxTextandImagefestival {
+        margin-left: 5rem;
+    }
+    .boxTextEvents1festival {
+        height: 678px;
+        justify-content: space-between;
+    }
+
+    .imageEvents1festival img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain; /* ครอบเต็มกรอบ */
+        border-radius: 8px;
+        height: 678px;
+        margin-left: 2rem;
+    }
+
+    .boxTextEvents1festival h3 {
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents1festival h2 {
+        font-size: 42px;
+    }
+    .boxTextEvents1festival p,
+    .boxTextEvents2festival p,
+    .boxTextEvents2festival2 p,
+    .boxtitleEvent3festival p {
+        font-size: 20px;
+    }
+    .boxTextEvents2festival h1,
+    .boxTextEvents2festival2 h1{
+        font-size:35px;
+    }
+    .boxEventFestgrid {
+        gap:2.5rem;
+        padding: 1rem;
+    }
+    .boximagegrid {
+        width: 400px;
+        height: 400px;
+    }
+}
+@media screen and (max-width: 1200px) {
+    .Eventsfestival {
+        margin-top: 10rem;
+        text-align: center;
+    }
+    .boxEvent1festival {
+        padding: 2rem 0;
+    }
+    .boxTextandImagefestival {
+        grid-template-columns: 1fr 1fr;
+    }
+    .imageEvents1festival,
+    .boxTextandImage2festival img {
+        max-width: 100%;
+    }
+    .boxTextEvents1festival {
+        margin-left: 0;
+        height: auto;
+        justify-content: center;
+    }
+    .boxTextEvents1festival h2,
+    .boxTextEvents2festival h1 {
+        font-size: 38px;
+    }
+    .boxTextEvents1festival h3 {
+        font-size: 22px;
+        margin-bottom: 1rem;
+        text-align: left;
+    }
+    .boxTextEvents1festival p,
+    .boxTextEvents2festival p,
+    .boxTextEvents2festival2 p,
+    .boxtitleEvent3festival p {
+        font-size: 18px;
+        padding: 0.2rem;
+    }
+    .boxTextEvents1festival p {
+        text-align: left;
+        margin-left: 1rem;
+    }
+    .imageEvents1festival img {
+        height: autos;
+    }
+    .boxTextandImage2festival {
+        flex-wrap: wrap-reverse;
+        gap: 2rem;
+        justify-content: center;
+
+    }
+    .boxTextandImage2festival img {
+        max-height: 100%;
+    }
+    .boxTextEvents2festival {
+        max-width: 100%;
+        margin: 0;
+    }
+    .boxTextEvents2festival h1 {
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents2festival2 h1 {
+        font-size: 28px;
+        margin-bottom: 2rem;
+    }
+    .boxTextandImage2festival2 {
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+    .boxTextEvents2festival2 {
+        max-width: 100%;
+        margin-right: 0;
+    }
+    .boxtitleEvent3festival {
+        padding: 2rem 0;
+    }
+    .boxEventFestgrid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+    .boximagegrid {
+        width: 300px;
+        height: 300px;
+    }
+    .cover-imageevent {
+        max-width: 750px;
+        height: 100%;
+    }
+    .play-button {
+        font-size: 80px;
+    
+    }
+    .containerEventsfestival hr {
+        margin: 1rem auto;
+    }
+    .boxTextEvents1festival h2 {
+        font-size: 30px;
+        text-align: left;
+        margin-left: 1rem;
+    }
+    .eventVideo video {
+        max-width: 700px;
+    }
+}
+@media screen and (max-width: 850px) {
+    .Eventsfestival {
+        margin-top: 10rem;
+        text-align: center;
+    }
+    .boxEvent1festival {
+        padding: 2rem 0;
+    }
+    .boxTextandImagefestival {
+        grid-template-columns: repeat(1,1fr);
+        margin-left: 0;
+        align-items: center;
+    }
+    .imageEvents1festival,
+    .boxTextandImage2festival img {
+        max-width: 100%;
+    }
+    .boxTextEvents1festival {
+        margin-left: 0;
+        height: auto;
+    }
+    .boxTextEvents1festival h2,
+    .boxTextEvents2festival h1 {
+        font-size: 30px;
+    }
+    .boxTextEvents1festival h3 {
+        font-size: 18px;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+    .boxTextEvents1festival p,
+    .boxTextEvents2festival p,
+    .boxTextEvents2festival2 p,
+    .boxtitleEvent3festival p {
+        font-size: 16px;
+        padding: 0.2rem;
+    }
+    .boxTextandImage2festival {
+        flex-wrap: wrap-reverse;
+        gap: 2rem;
+        justify-content: center;
+
+    }
+    .boxTextandImage2festival img {
+        max-height: 100%;
+    }
+    .boxTextEvents2festival {
+        max-width: 100%;
+        margin-left: 0;
+    }
+    .boxTextEvents2festival h1 {
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents2festival2 h1 {
+        font-size: 20px;
+        margin-bottom: 2rem;
+    }
+    .boxTextandImage2festival2 {
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+    .boxTextEvents2festival2 {
+        max-width: 100%;
+        margin-right: 0;
+    }
+    .boxtitleEvent3festival {
+        padding: 2rem 0;
+    }
+    .boxEventFestgrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    .boximagegrid {
+        width: 300px;
+        height: 300px;
+    }
+    .cover-imageevent {
+        max-width: 750px;
+        height: 100%;
+    }
+    .play-button {
+        font-size: 80px;
+    
+    }
+    .containerEventsfestival hr {
+        margin: 1rem auto;
+    }
+    .boxTextEvents1festival h2 {
+        margin-top: 1rem;
+    }
+    .eventVideo video {
+        max-width: 700px;
+    }
+}
+@media screen and (max-width: 500px) {
+    .Eventsfestival {
+        margin-top: 10rem;
+        text-align: center;
+    }
+    .boxEvent1festival {
+        padding: 2rem 0;
+    }
+    .boxTextandImagefestival {
+        grid-template-columns: repeat(1,1fr);
+        margin-left: 0;
+        align-items: center;
+    }
+    .imageEvents1festival,
+    .boxTextandImage2festival img {
+        max-width: 100%;
+    }
+    .boxTextEvents1festival {
+        margin-left: 0;
+        justify-content: center;
+        height: auto;
+    }
+    .boxTextEvents1festival h2,
+    .boxTextEvents2festival h1 {
+        font-size: 20px;
+    }
+    .boxTextEvents1festival h3 {
+        font-size: 18px;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+    .boxTextEvents1festival p,
+    .boxTextEvents2festival p,
+    .boxTextEvents2festival2 p,
+    .boxtitleEvent3festival p {
+        font-size: 16px;
+        padding: 0.2rem;
+    }
+    .boxTextandImage2festival {
+        flex-wrap: wrap-reverse;
+        gap: 2rem;
+        justify-content: center;
+
+    }
+    .boxTextandImage2festival img {
+        max-height: 100%;
+    }
+    .boxTextEvents2festival {
+        max-width: 100%;
+        margin-left: 0;
+    }
+    .boxTextEvents2festival h1 {
+        margin-bottom: 2rem;
+    }
+    .boxTextEvents2festival2 h1 {
+        font-size: 20px;
+        margin-bottom: 2rem;
+    }
+    .boxTextandImage2festival2 {
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+    .boxTextEvents2festival2 {
+        max-width: 100%;
+        margin-right: 0;
+    }
+    .boxtitleEvent3festival {
+        padding: 2rem 0;
+    }
+    .boxEventFestgrid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1rem;
+    }
+    .boximagegrid {
+        width: 300px;
+        height: 300px;
+    }
+    .cover-imageevent {
+        max-width: 350px;
+        height: 100%;
+    }
+    .play-button {
+        font-size: 80px;
+    
+    }
+    .containerEventsfestival hr {
+        margin: 1rem auto;
+    }
+    .boxTextEvents1festival h2 {
+        margin-top: 1rem;
+    }
+    .eventVideo video {
+        max-width: 300px;
+    }
+    .imageEvents1festival img {
+        height: auto;
+        margin-left: 0;
+    }
+}

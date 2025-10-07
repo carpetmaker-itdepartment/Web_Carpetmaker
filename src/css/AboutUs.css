@@ -1,0 +1,479 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+.bgSectioAbout {
+    background-color: var(--bgContents4);
+}
+.aboutUstitle {
+    margin-bottom: 4rem;
+}
+.contents5 {
+    margin-top: 6rem;
+    margin-bottom: 6rem;
+}
+.cardImg2 {
+    max-width: calc(100% - 50px);
+    margin: 0 auto;
+    border: none;
+    gap: 3rem;
+    display: flex;
+}
+.cardImg2 img {
+    max-width: 870px;
+    width: 100%;
+    height: 550px;
+}
+.gridContentAboutsMid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: calc(100% - 222px);
+    margin: 4rem auto;
+}
+.gridContentAboutsMid img {
+    max-width: 500px;
+}
+.textGridProjectMid {
+    max-width: 500px;
+}
+.aboutTextpading {
+    max-width: 1654px;
+    margin: 0 auto;
+}
+.textAboutUscontents {
+    font-size: 1.75rem;
+}
+.detailGridabout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6rem;
+    max-width: 1654px;
+    margin: 0 auto;
+}
+.contentBottomAbout {
+    padding: 4rem 0;
+    background-color: var(--bgContents4);
+}
+.containerBottomAbout div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1654px;
+    margin: 0 auto;
+}
+.containerBottomAbout p,
+.containerBottomAbout h1 {
+    height: 225px;
+}
+.containerBottomAbout h1 {
+    font-family: "Cinzel";
+    font-weight: normal;
+    font-size: 3rem;
+    color: var(--bgFontContents);
+    width: 100%;
+}
+.textGridProjectMid {
+    font-size: 1.5rem;
+    color: var(--bgFontContents);
+    text-align: center;
+}
+.aboutTextpading h1 {
+    padding-bottom: 2rem;
+    letter-spacing: 1px;
+    font-family: "Cinzel";
+    font-weight: normal;
+    color: var(--bgFontContents);
+}
+.aboutTextpading p {
+    color: var(--bgfontHome);
+}
+.gridContentAboutsMid div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.containerBottomAbout p {
+    font-size: 1.75rem;
+    color: var(--bgFontContents);
+}
+/* .gridContentProjectMid .containerProjectMid p {
+    font-size: 1.25rem;
+} */
+.crafInno {
+    color: var(--bgFontContents);
+    font-family: "Cinzel";
+    font-weight: normal;
+}
+.imageOurDoor {
+    max-height: 850px;
+}
+
+@media (min-width: 300px) {
+    .abouts {
+        margin-top: 10rem;
+    }
+    /* .contents5 {
+        margin: 3rem 0;
+    } */
+    .cardImg2 {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    .cardImg2 img {
+        height: 100%;
+    }
+    .aboutUstitle {
+        margin-bottom: 2rem;
+    }
+    .gridContentAboutsMid {
+        grid-template-columns: repeat(1, 1fr);
+        max-width: calc(100% - 16px);
+    }
+    .textGridProjectMid,
+    .textAboutUscontents {
+        font-size: 1rem;
+    }
+    .detailGridabout,
+    .containerBottomAbout div{
+        flex-wrap: wrap;
+    }
+    .imageOurDoor,
+    .gridContentAboutsMid img {
+        width: 100%;
+    }
+    .card-body {
+        padding: 1rem;
+    }
+    .containerBottomAbout h1 {
+        font-size: 2rem;
+        height: auto;
+        padding: 1rem;
+    }
+    .containerBottomAbout p {
+        font-size: 1rem;
+        height: auto;
+        padding: 1rem;
+    }
+    
+}
+@media (min-width: 700px) {
+    .gridContentAboutsMid img {
+        max-width: 100%;
+    }
+    .textGridProjectMid, .textAboutUscontents {
+        font-size: 1.5rem;
+    }
+    .containerBottomAbout h1 {
+        font-size: 3rem;
+    }
+    .containerBottomAbout p {
+        font-size: 1.75rem;
+    }
+}
+
+@media (min-width: 1400px) {
+    .abouts {
+        margin-top: 0;
+    }
+    .cardImg2 {
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 2rem;
+    }
+    .cardImg2 img {
+        height: 550px;
+    }
+    .card-body {
+        padding: 0;
+        padding-left: 2rem;
+    }
+    .gridContentAboutsMid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .detailGridabout, .containerBottomAbout div {
+        flex-wrap: nowrap;
+    }
+}
+@media (max-width: 1800px) {
+    .cardImg2 img {
+        max-width: 700px;
+        height: auto;
+    }
+    .gridContentAboutsMid img {
+        max-width: 400px;
+    }
+    .textGridProjectMid,
+    .aboutTextpading p,
+    .containerBottomAbout p {
+        font-size: 1.25rem;
+    }
+    .gridContentAboutsMid div {
+        justify-content: start;
+    }
+    .aboutTextpading h1 {
+        font-size: 1.8rem;
+    }
+    .containerBottomAbout h1 {
+        font-size: 2rem;
+        padding-left: 10rem;
+    }
+}
+@media (max-width: 1366px) {
+    .cardImg2 img {
+        max-width: 100%;
+    }
+    .contents5 {
+        margin: 2rem 0;
+    }
+    .gridContentAboutsMid img {
+        max-width: 550px;
+    }
+    .aboutTextpading h1 {
+        text-align: center;
+    }
+    .textGridProjectMid, .aboutTextpading p, .containerBottomAbout p {
+        text-align: center;
+    }
+    .card-body {
+        text-align: center;
+    }
+    .imageOurDoor {
+        padding: 0 1rem;
+    }
+    .containerBottomAbout h1 {
+        text-align: center;
+        font-size: 2.5rem;
+        padding-left: 0;
+    }
+    .contentBottomAbout {
+        padding: 0;
+    }
+    .containerBottomAbout div {
+        gap: 0;
+        padding: 0 1rem;
+    }
+}
+@media (max-width: 500px) {
+    .aboutTextpading h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .aboutTextpading p,
+    .textGridProjectMid,
+    .containerBottomAbout p {
+        font-size: 1rem;
+        text-align: center;
+    }
+    .containerBottomAbout h1 {
+        padding-left: 1rem;
+    }
+    .contents5 {
+        margin: 2rem 0;
+        margin-bottom: 0;
+    }
+    .gridContentAboutsMid {
+        margin: 1rem auto;
+    }
+    .contentProjectMid {
+        padding: 1rem 0;
+    }
+    .detailGridabout {
+        gap: 2rem;
+    }
+    .imageOurDoor {
+        padding: 0 1rem;
+    }
+    .containerBottomAbout h1 {
+        text-align: left;
+        font-size: 1.5rem;
+        padding: 0;
+        padding-left: 2rem;
+    }
+    .containerBottomAbout div {
+        gap: 1rem;
+    }
+    .containerBottomAbout p {
+        text-align: left;
+        padding-left: 2rem;
+    }
+    .contentBottomAbout {
+        padding: 1rem 0;
+    }
+    /* .containerHallTop p {
+        padding: 2rem 0;
+    } */
+}
+@media (min-width: 1700px) {
+    .textGridProjectMid, .textAboutUscontents {
+        font-size: 1.75rem;
+    }
+    .gridContentAboutsMid img {
+        max-width: 500px;
+    }
+    .gridContentAboutsMid div {
+        justify-content: start;
+    }
+}
+
+
+/* @media screen and (max-width: 1600px) {
+    .gridContentAboutsMid {
+        max-width: calc(100% - 150px);
+        gap: 2rem;
+    }
+    .gridContentAboutsMid img {
+        max-width: 400px;
+        max-height: 100%;
+    }
+    .textGridProjectMid {
+        font-size: 1.25rem;
+    }
+    .contentProjectBottom {
+        padding: 4rem 0;
+    }
+    .aboutTextpading h1 {
+        font-size: 2.25rem;
+    }
+    .textAboutUscontents {
+        font-size: 1.5rem;
+    }
+    .detailGridabout {
+        padding: 0 2rem;
+    }
+    .aboutUstitle {
+        margin-bottom: 2rem;
+    }
+    .containerBottomAbout h1 {
+        font-size: 2.75rem;
+    }
+    .containerBottomAbout p {
+        font-size: 1.5rem;
+    }
+    .contentBottomAbout {
+        padding: 2rem ;
+    }
+}
+@media screen and (max-width: 1500px) {
+    .gridContentProjectMid {
+        padding: 0 1rem;
+    }
+    .detailGridabout {
+        padding: 0 1rem;
+    }
+    .containerBottomAbout {
+        padding: 0 1rem;
+    }
+    
+    .gridContentAboutsMid img {
+        max-width: 350px;
+    }
+    .textGridProjectMid{
+        font-size: 1.25rem;
+    }
+    .aboutTextpading h1 {
+        font-size: 2rem;
+    }
+    .textAboutUscontents {
+        font-size: 1.25rem;
+    }
+}
+@media screen and (max-width: 1366px) {
+    .abouts {
+        margin-top: 10rem;
+    }
+    .responSive {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .aboutTextpading img {
+        max-width: 800px;
+    }
+    .aboutTextpading {
+        text-align: center;
+    }
+    .containerHallTop p {
+        margin: 2rem 0;
+        font-size: 1.5rem;
+    }
+    .aboutUstitle {
+        margin-bottom: 2rem;
+    }
+    .gridContentAboutsMid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .gridContentAboutsMid img {
+        max-width: 100%;
+    }
+    .gridContentAboutsMid div {
+        padding: 2rem;
+    }
+    .detailGridabout {
+        flex-wrap: wrap-reverse;
+    }
+    .imageOurDoor {
+        max-height: 100%;
+        width: 100%;
+    }
+}
+@media screen and (max-width: 800px) {
+    .aboutTextpading img {
+        max-width: 650px;
+    }
+    .detailGridabout {
+        flex-wrap: wrap-reverse;
+    }
+    .containerBottomAbout p {
+        font-size: 1.5rem;
+    }
+}
+@media screen and (max-width: 500px) {
+    .aboutTextpading img {
+        max-width: 350px;
+    }
+    .gridContentProjectMid {
+        flex-direction: column;
+    }
+    .detailGridabout {
+        flex-wrap: wrap-reverse;
+    }
+    .detailGridabout img {
+        width: 100%;
+        height: 0;
+        height: auto;
+    }
+    .responSive img {
+        height: auto;
+    }
+    .containerBottomAbout div {
+        flex-direction: column;
+        text-align: center;
+    }
+    .containerBottomAbout h1 {
+        font-size: 2.5rem;
+        height: auto;
+    }
+    .containerBottomAbout p {
+        font-size: 1rem;
+    }
+    .containerHallTop p {
+        font-size: 1rem;
+    }
+    .contents5 {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+    .gridContentAboutsMid {
+        max-width: calc(100% - 16px);
+        margin: 0 auto;
+    }
+
+} */
