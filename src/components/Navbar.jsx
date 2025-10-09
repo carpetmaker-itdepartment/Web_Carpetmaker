@@ -163,9 +163,9 @@ function Navbar() {
                                                     <li className="csr"><NavLink to="/Events/Csr" activeclass="active"  style={{ pointerEvents: "none", cursor: "pointer" }}>CSR & COLLABRATION</NavLink>
                                                         <div className="drop-menu2">
                                                             <ul>
-                                                                <li><NavLink to="/Events/Csr/Communitysupport">COMMUNITY SUPPORT</NavLink></li>
-                                                                <li><NavLink to="/Events/Csr/Educational">EDUCATIONAL INSTITUTE</NavLink></li>
-                                                                <li><NavLink to="/Events/Csr/Donation">DONATION</NavLink></li>
+                                                                <li><NavLink to="/Events/Csr&collabration/Communitysupport">COMMUNITY SUPPORT</NavLink></li>
+                                                                <li><NavLink to="/Events/Csr&collabration/Educationalinstitute">EDUCATIONAL INSTITUTE</NavLink></li>
+                                                                <li><NavLink to="/Events/Csr&collabration/Donation">DONATION</NavLink></li>
                                                             </ul>
                                                         </div>
                                                     </li>

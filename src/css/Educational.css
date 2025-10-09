@@ -1,0 +1,69 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+h1,h3,p {
+    margin: 0;
+    padding: 0;
+}
+
+
+/*-- factory event -- */
+.contentFactory {
+    max-width: 1920px;
+    margin: 0 auto;
+    margin-top: 111px;
+    display: flex;
+    align-items: center;
+    gap: 143.5px;
+}
+.contentFactory img {
+    max-width: 1067px;
+    max-height: 800px;
+}
+.textFactory h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 50px;
+}
+.textFactory h3 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 30px;
+    margin-top: 21px;
+    margin-bottom: 26px;
+}
+.textFactory p {
+    font-size: 24px;
+}
+
+
+/*--- eventTwo --*/
+.bgEventtwo {
+    background-color: var(--bgContents4);
+    margin-top: 110px;
+}
+.containerEventtwo {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: flex;
+    gap: 102px;
+    align-items: center;
+}
+.textEventtwo {
+    margin-left: 105px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+.textEventtwo p {
+    font-size: 24px;
+    color: var(--bgFontContents);
+}

@@ -88,9 +88,9 @@ function App() {
             <Route path='/Events' element={<Events />} />
             <Route path='/Events/ArchitectExpo' element={<ArchitectExpo/>}/>
             <Route path='/Events/Isancreativefestival' element={<Isancreativefestival/>}/>
-            <Route path='/Events/Csr/Communitysupport' element={<Communitysupport/>}/>
-            <Route path='/Events/Csr/Educational' element={<Educational/>}/>
-            <Route path='/Events/Csr/Donation' element={<Donation/>}/>
+            <Route path='/Events/Csr&collabration/Communitysupport' element={<Communitysupport/>}/>
+            <Route path='/Events/Csr&collabration/Educationalinstitute' element={<Educational/>}/>
+            <Route path='/Events/Csr&collabration/Donation' element={<Donation/>}/>
 
 
             <Route path='/ContactUs' element={<ContactUs />} />
