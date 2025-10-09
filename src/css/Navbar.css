@@ -148,14 +148,50 @@ a {
     padding-bottom: 1rem;
     margin-right: 2rem;
 }
+
 .drop-menu ul li {
     display: inline-block;
     transition: all 1ms cubic-bezier(0.075, 0.82, 0.165, 1);
     position: relative;
 }
+.drop-menu2 {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 100%;
+  background-color: var(--bg);
+  min-width: 230px;  /* ✅ เพิ่มความกว้างเริ่มต้น */
+  width: max-content; /* ✅ ให้ขยายตามข้อความอัตโนมัติ */
+  padding: 1rem 0.5rem; /* ✅ เพิ่มระยะภายใน */
+  z-index: 10;
+}
+
+.drop-menu2 ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+    margin-right: 2rem;
+}
+.drop-menu2 ul li {
+  display: inline-block;
+    transition: all 1ms cubic-bezier(0.075, 0.82, 0.165, 1);
+    position: relative;
+}
+.csr {
+  position: relative;
+}
+
+.csr:hover .drop-menu2 {
+  display: block;
+}
+
 .main-list li:hover .drop-menu {
     display: block;
 }
+
 
 /* ---- toggle ---- */
 .nav__toggler {

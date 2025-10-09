@@ -35,6 +35,9 @@ import CarpetXl from './BlogPress/CarpetXl';
 import "./assets/fonts/CSPraJad v2.otf";
 import ArchitectExpo from './Events/ArchitectExpo'
 import Isancreativefestival from './Events/Isancreativefestival'
+import Communitysupport from './Events/Communitysupport'
+import Educational from './Events/Educational'
+import Donation from './Events/Donation'
 // import SlideBar from './components/SlideBar'
 
 
@@ -85,6 +88,10 @@ function App() {
             <Route path='/Events' element={<Events />} />
             <Route path='/Events/ArchitectExpo' element={<ArchitectExpo/>}/>
             <Route path='/Events/Isancreativefestival' element={<Isancreativefestival/>}/>
+            <Route path='/Events/Csr/Communitysupport' element={<Communitysupport/>}/>
+            <Route path='/Events/Csr/Educational' element={<Educational/>}/>
+            <Route path='/Events/Csr/Donation' element={<Donation/>}/>
+
 
             <Route path='/ContactUs' element={<ContactUs />} />
 

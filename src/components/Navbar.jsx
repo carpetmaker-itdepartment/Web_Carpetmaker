@@ -160,6 +160,15 @@ function Navbar() {
                                                 <ul>
                                                     <li><NavLink to="/Events/ArchitectExpo">ARCHITECT EXPO</NavLink></li>
                                                     <li><NavLink to="/Events/Isancreativefestival">ISAN CREATIVE FESTIVAL</NavLink></li>
+                                                    <li className="csr"><NavLink to="/Events/Csr" activeclass="active"  style={{ pointerEvents: "none", cursor: "pointer" }}>CSR & COLLABRATION</NavLink>
+                                                        <div className="drop-menu2">
+                                                            <ul>
+                                                                <li><NavLink to="/Events/Csr/Communitysupport">COMMUNITY SUPPORT</NavLink></li>
+                                                                <li><NavLink to="/Events/Csr/Educational">EDUCATIONAL INSTITUTE</NavLink></li>
+                                                                <li><NavLink to="/Events/Csr/Donation">DONATION</NavLink></li>
+                                                            </ul>
+                                                        </div>
+                                                    </li>
                                                 </ul>
                                             </div>
                                         </li>

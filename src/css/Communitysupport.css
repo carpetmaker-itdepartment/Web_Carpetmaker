@@ -1,0 +1,389 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+h1,p {
+    margin: 0;
+    padding: 0;
+} 
+
+.containerEventsCommu {
+    max-width: 100%;
+}
+
+/* ========= COMMON TEXT STYLES ========= */
+.text-weaving h1,
+.textRomyen h1,
+.textWhatonce h1,
+.textCollaboration h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+}
+
+.text-weaving h1 {
+    font-size: 50px;
+    text-align: center;
+    margin-top: 93px;
+    margin-bottom: 93px;
+}
+
+/* ========= ROMYEN SECTION ========= */
+.contentsRomyen {
+    display: flex;
+    align-items: center;
+    gap: 99px;
+    max-width: 1920px;
+    margin: 0 auto;
+    flex-wrap: nowrap;
+}
+
+.boxImageRomyen img {
+    height: 800px;
+    width: 1064px;
+    object-fit: cover;
+}
+
+.textRomyen h1 {
+    font-size: 42px;
+}
+
+.textRomyen p {
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* ========= WHAT ONCE SECTION ========= */
+.BgWhat {
+    background-color: var(--bgContents4);
+    margin-top: 110px;
+}
+
+.whatonce {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 105px;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.boximageWhatonce img {
+    height: 800px;
+    width: 1064px;
+    object-fit: cover;
+}
+
+.textWhatonce {
+    margin-left: 204px;
+}
+
+.textWhatonce h1 {
+    font-size: 42px;
+}
+
+.textWhatonce p {
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* ========= TEXT COLLABORATION ========= */
+.textCollaboration {
+    margin-top: 96px;
+    margin-bottom: 43px;
+    text-align: center;
+}
+
+.textCollaboration h1 {
+    font-size: 50px;
+}
+
+.textCollaboration p {
+    font-size: 28px;
+    margin-top: 6.5px;
+}
+
+/* ========= FINAL IMAGES ========= */
+.eventcommuFinal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+    flex-wrap: wrap;
+}
+
+.eventcommuFinal img {
+    width: 820px;
+    height: 550px;
+    object-fit: cover;
+}
+
+/* ========= HR ========= */
+.containerAllEvent hr {    
+    max-width: 500px;
+    margin: 111px auto;
+    background-color: var(--bgHr);
+    height: 3px;
+    border: none;
+}
+/* ======================================================
+   📱 RESPONSIVE DESIGN
+====================================================== */
+
+/* 💻 1600px ↓ (Notebook / Laptop) */
+@media screen and (max-width: 1600px) {
+    .text-weaving h1 {
+        font-size: 45px;
+    }
+    .contentsRomyen,
+    .whatonce {
+        gap: 80px;
+    }
+
+    .textRomyen h1,
+    .textWhatonce h1 {
+        font-size: 34px;
+    }
+
+    .textRomyen p,
+    .textWhatonce p {
+        font-size: 18px;
+    }
+
+    .textCollaboration h1 {
+        font-size: 38px;
+    }
+
+    .textCollaboration p {
+        font-size: 22px;
+    }
+
+    .boxImageRomyen img,
+    .boximageWhatonce img {
+        max-width: 870px;
+        max-height: 500px;
+    }
+    .textWhatonce {
+        margin-left: 110px;
+    }
+    .eventcommuFinal img {
+        max-width: 680px;
+        max-height: 450px;
+        object-fit: cover;
+    }
+}
+
+/* 💻 1366px ↓ (Common Notebook size / 125% scaling) */
+@media screen and (max-width: 1366px) {
+    .contentsRomyen,
+    .whatonce {
+        gap: 50px;
+        padding: 0 30px;
+    }
+
+    .textRomyen h1,
+    .textWhatonce h1 {
+        font-size: 32px;
+    }
+
+    .textRomyen p,
+    .textWhatonce p {
+        font-size: 18px;
+    }
+
+    .textCollaboration h1 {
+        font-size: 36px;
+    }
+
+    .textCollaboration p {
+        font-size: 20px;
+    }
+
+    .boxImageRomyen img,
+    .boximageWhatonce img {
+        max-width: 600px;
+    }
+
+    .text-weaving h1 {
+        font-size: 40px;
+        margin-top: 35px;
+        margin-bottom: 35px;
+    }
+    .BgWhat {
+        margin-top: 50px;
+        padding: 1rem;
+    }
+}
+
+/* 💻 1024px ↓ (Tablet Horizontal) */
+@media screen and (max-width: 1024px) {
+    .contentsRomyen,
+    .whatonce {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 0 20px;
+    }
+    .whatonce {
+        flex-direction: column-reverse;
+    }
+
+    .textRomyen,
+    .textWhatonce {
+        max-width: 700px;
+    }
+
+    .textRomyen h1,
+    .textWhatonce h1 {
+        font-size: 30px;
+    }
+
+    .textRomyen p,
+    .textWhatonce p {
+        font-size: 18px;
+    }
+
+    .textCollaboration h1 {
+        font-size: 34px;
+    }
+
+    .textCollaboration p {
+        font-size: 20px;
+    }
+
+    .eventcommuFinal img {
+        width: 90%;
+    }
+    .textWhatonce {
+        margin-left: 0;
+    }
+}
+
+/* 📲 768px ↓ (Tablet Vertical / iPad Mini) */
+@media screen and (max-width: 768px) {
+    .text-weaving h1 {
+        font-size: 32px;
+        margin: 60px 0;
+    }
+
+    .contentsRomyen,
+    .whatonce {
+        gap: 25px;
+    }
+
+    .textRomyen h1,
+    .textWhatonce h1 {
+        font-size: 26px;
+    }
+
+    .textRomyen p,
+    .textWhatonce p,
+    .textCollaboration p {
+        font-size: 16px;
+    }
+
+    .textCollaboration h1 {
+        font-size: 28px;
+    }
+
+    .eventcommuFinal img {
+        width: 95%;
+    }
+
+    .containerAllEvent hr {
+        max-width: 300px;
+        margin: 70px auto;
+    }
+}
+
+/* 📱 480px ↓ (Mobile) */
+@media screen and (max-width: 480px) {
+    .text-weaving h1 {
+        font-size: 24px;
+        margin: 40px 0;
+    }
+
+    .textRomyen h1,
+    .textWhatonce h1,
+    .textCollaboration h1 {
+        font-size: 22px;
+    }
+
+    .textRomyen p,
+    .textWhatonce p,
+    .textCollaboration p {
+        font-size: 15px;
+    }
+
+    .contentsRomyen,
+    .whatonce {
+        gap: 20px;
+    }
+
+    .eventcommuFinal img {
+        width: 100%;
+    }
+
+    .containerAllEvent hr {
+        max-width: 200px;
+        margin: 50px auto;
+    }
+    .boxImageRomyen img, .boximageWhatonce img {
+        max-width: 100%;
+    }
+    .textCollaboration {
+        margin-top: 1rem;
+    }
+}
+
+
+
+
+
+/* ซ่อนเริ่มต้น */
+.animate-left, .animate-right {
+  opacity: 0;
+  transform: translateX(0);
+  transition: all 0.8s ease-out;
+}
+
+/* เมื่อเลื่อนเข้ามา */
+.animate-left.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: animate-left 0.8s ease-out forwards;
+}
+
+.animate-right.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: animate-right 0.8s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes animate-left {
+  0% {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes animate-right {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
