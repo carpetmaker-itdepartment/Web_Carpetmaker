@@ -21,8 +21,6 @@ import imageGrid4 from "../assets/imageEducational/Educational Institute-11.webp
 import imageGrid5 from "../assets/imageEducational/Educational Institute-12.webp";
 import imageGrid6 from "../assets/imageEducational/Educational Institute-13.webp";
 
-
-
 import play from "../assets/imageEducational/TU_VDO_Thumbnail.png";
 
 
