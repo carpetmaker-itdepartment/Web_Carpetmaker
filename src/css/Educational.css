@@ -57,6 +57,10 @@ h1,h3,p {
     gap: 102px;
     align-items: center;
 }
+.containerEventtwo img {
+    width: 1067px;
+    height: 800px;
+}
 .textEventtwo {
     margin-left: 105px;
     display: flex;
@@ -66,4 +70,323 @@ h1,h3,p {
 .textEventtwo p {
     font-size: 24px;
     color: var(--bgFontContents);
+}
+
+/*-- image footer */
+.boxTreeimage {
+    max-width: 1920px;
+    margin: 0 auto;
+    margin-top: 111px;
+    display: flex;
+    gap: 97px;
+    padding-left: 113px;
+    padding-right: 113px;
+}
+.boxTreeimage img {
+    width: 500px;
+    height: 500px;
+}
+
+
+/*--- video --- */
+.videoEducational {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 2rem;
+    margin: 111px 0;
+    position: relative;
+}
+
+
+/* ========= HR ========= */
+.containerEducation hr {
+    max-width: 500px;
+    margin: 111px auto;
+    background-color: var(--bgHr);
+    height: 3px;
+    border: none;
+}
+
+/*========= collaboorative ========== */
+.contentCollaborative {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 85.5px;
+}
+.boximageCollaborative img {
+    width: 1067px;
+    height: 750px;
+}
+.textCollaborative h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+.textCollaborative h3 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.textCollaborative p {
+    font-size: 24px;
+}
+
+/* ====== textcraetive ===== */
+.textCreativity {
+    text-align: center;
+    margin: 70px auto;
+}
+.textCreativity h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+.textCreativity p {
+    font-size: 24px;
+}
+
+/* ===== gridimage ===== */
+.coontainerImageGrid {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 109px ;
+}
+.imageGridbox {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.imageGridbox img {
+    width: 500px;
+    height: 500px;
+}
+
+/* === textFooter ==*/
+.textFooter {
+    margin: 101px auto;
+    text-align: center;
+}
+.textFooter p {
+    font-size: 24px;
+    color: var(--bgFontContents);
+}
+
+/* =============================== */
+/*   RESPONSIVE (APPEND-ONLY) v2   */
+/* =============================== */
+
+/* ป้องกัน flex item รันออกขอบเมื่อมี gap ใหญ่ */
+@media (max-width: 1600px) {
+  .contentFactory,
+  .containerEventtwo,
+  .contentCollaborative {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  /* ให้ทุกคอลัมน์ยอมลดขนาดและห่อบรรทัดได้ */
+  .contentFactory > * ,
+  .containerEventtwo > * ,
+  .contentCollaborative > * {
+    min-width: 0;
+    flex: 1 1 420px;
+  }
+}
+
+/* ====== 1440–1536 (รวมกรณี 1920@125%) ====== */
+@media (max-width: 1536px) {
+  .contentFactory { gap: 56px; }
+  .containerEventtwo { gap: 56px; }
+  .contentCollaborative { gap: 56px; }
+
+  /* รูปให้ยืดเต็มคอลัมน์ แต่ไม่เกินขนาดเดิม */
+  .contentFactory img { width: 100% !important; height: auto !important; max-width: 1067px; }
+  .containerEventtwo img { width: 100% !important; height: auto !important; max-width: 1067px; }
+  .boximageCollaborative img { width: 100% !important; height: auto !important; max-width: 1067px; }
+
+  /* แถวภาพท้ายเพจ: จาก fixed เป็นยืดหยุ่น */
+  .boxTreeimage { 
+    gap: 32px; 
+    padding-left: 32px; 
+    padding-right: 32px; 
+    /* flex-wrap: wrap;  */
+}
+  .boxTreeimage img { 
+    width: 350px; 
+    height: 350px; 
+}
+
+  .coontainerImageGrid { grid-template-columns: repeat(3, 1fr); row-gap: 64px; padding: 0 32px; column-gap: 64px; }
+  .imageGridbox img { width: 100%; height: auto; max-width: 100%; }
+  .textCollaborative h1 {font-size: 36px;}
+  .textCollaborative h3 {font-size: 28px;}
+}
+
+/* ====== 1366 ลงไป (จอ 1366x768) ====== */
+@media (max-width: 1366px) {
+  .contentFactory,
+  .containerEventtwo,
+  .contentCollaborative {
+    gap: 48px;
+  }
+  .containerEducation {
+    margin-top: 10rem;
+  }
+
+  /* กันข้อความเบียดขอบขวา */
+  .textFactory,
+  .textEventtwo,
+  .textCollaborative { text-align: center; }
+.boxTreeimage {flex-wrap: wrap;}
+  /* ภาพ 3 ใบล่างเหลือ 2 คอลัมน์ชัด ๆ */
+  .boxTreeimage img { width: calc(50% - 16px); }
+  .boxTreeimage img {height: auto;}
+}
+
+/* ====== 1280 ลงไป ====== */
+@media (max-width: 1280px) {
+  .contentFactory,
+  .containerEventtwo,
+  .contentCollaborative {
+    gap: 40px;
+    padding: 0 24px;
+  }
+}
+
+/* ====== 1024 ลงไป (iPad / small laptop) ====== */
+@media (max-width: 1024px) {
+  /* บังคับเป็นคอลัมน์เดียวแน่ ๆ */
+  .contentFactory,
+  .containerEventtwo,
+  .contentCollaborative {
+    flex-direction: column;
+    align-items: center;
+  }
+  .textEventtwo { margin-left: 0; padding: 0 8px; }
+
+  .boxTreeimage { gap: 24px; }
+  .boxTreeimage img { width: 100%; }
+
+  .coontainerImageGrid { grid-template-columns: 1fr; row-gap: 48px; }
+
+  .containerEducation hr { max-width: 65%; margin: 72px auto; }
+}
+
+/* ====== 768 ลงไป (mobile landscape / tablet portrait) ====== */
+@media (max-width: 768px) {
+  .contentFactory,
+  .containerEventtwo,
+  .contentCollaborative,
+  .boxTreeimage,
+  .coontainerImageGrid,
+  .videoEducational,
+  .textCreativity,
+  .textFooter {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* ลดตัวอักษรนิดหน่อยเพื่อไม่ล้น */
+  .textFactory h1,
+  .textCollaborative h1,
+  .textCreativity h1 { font-size: 38px; }
+  .textFactory h3,
+  .textCollaborative h3 { font-size: 24px; }
+  .textFactory p,
+  .textCollaborative p,
+  .textEventtwo p,
+  .textCreativity p,
+  .textFooter p { font-size: 20px; }
+  .bgEventtwo {margin-top: 1rem;}
+  .contentFactory > *, .containerEventtwo > *, .contentCollaborative > * {
+            min-width: 0;
+        flex: 1 1 ;
+  }
+}
+
+/* ====== 576 ลงไป (mobile) ====== */
+@media (max-width: 576px) {
+  .textFactory h1,
+  .textCollaborative h1,
+  .textCreativity h1 { font-size: 30px; }
+  .textFactory h3,
+  .textCollaborative h3 { font-size: 20px; }
+  .textFactory p,
+  .textCollaborative p,
+  .textEventtwo p,
+  .textCreativity p,
+  .textFooter p { font-size: 18px; }
+
+  .videoEducational { margin: 64px 0; }
+  .videoEducational video { width: 100% !important; height: auto !important; }
+
+  .containerEducation hr { max-width: 50%; margin: 56px auto; }
+}
+
+/* ====== เสริมกันภาพล้นเมื่อซูมหนัก ๆ ====== */
+@media (min-resolution: 1dppx) {
+  .contentFactory img,
+  .containerEventtwo img,
+  .boximageCollaborative img,
+  .boxTreeimage img,
+  .imageGridbox img {
+    image-rendering: auto;
+  }
+}
+
+
+
+
+/* ซ่อนเริ่มต้น */
+.animate-left, .animate-right {
+  opacity: 0;
+  transform: translateX(0);
+  transition: all 0.8s ease-out;
+}
+
+/* เมื่อเลื่อนเข้ามา */
+.animate-left.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: animate-left 0.8s ease-out forwards;
+}
+
+.animate-right.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: animate-right 0.8s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes animate-left {
+  0% {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes animate-right {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
 }
