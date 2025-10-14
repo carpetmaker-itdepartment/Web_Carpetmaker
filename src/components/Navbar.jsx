@@ -167,11 +167,11 @@ function Navbar() {
                                                     <li><NavLink to="/Events/Isancreativefestival">ISAN CREATIVE FESTIVAL</NavLink></li>
                                                     <li className="csr"><NavLink to="/Events/Csr" activeclass="active" style={{ pointerEvents: "none", cursor: "pointer" }}>CSR & COLLABRATION</NavLink>
                                                         <div className="drop-menu2">
-                                                            <ul>
+                                                            <div className='drop-menu2-1'>
                                                                 <li><NavLink to="/Events/Csr&collabration/Communitysupport">COMMUNITY SUPPORT</NavLink></li>
                                                                 <li><NavLink to="/Events/Csr&collabration/Educationalinstitute">EDUCATIONAL INSTITUTE</NavLink></li>
                                                                 <li><NavLink to="/Events/Csr&collabration/Donation">DONATION</NavLink></li>
-                                                            </ul>
+                                                            </div>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -300,7 +300,7 @@ function Navbar() {
                                         </svg>
                                     </a>
                                 </li>
-                                <li className=' p-0'>
+                                <li className='p-0'>
                                     {openSubmenu5 && (
                                         <ul className='dropList'>
                                             <li><Link onClick={() => { closeMenu(), navToggle() }} to="/Events/Csr&collabration/Communitysupport">COMMUNITY SUPPORT</Link></li>

@@ -162,23 +162,30 @@ a {
   background-color: var(--bg);
   min-width: 230px;  /* ✅ เพิ่มความกว้างเริ่มต้น */
   width: max-content; /* ✅ ให้ขยายตามข้อความอัตโนมัติ */
-  padding: 1rem 0.5rem; /* ✅ เพิ่มระยะภายใน */
+  padding: 1rem; /* ✅ เพิ่มระยะภายใน */
   z-index: 10;
 }
 
-.drop-menu2 ul {
+.drop-menu2 .drop-menu2-1 {
     list-style: none;
     display: flex;
     gap: 1rem;
     flex-direction: column;
-    padding-top: 3rem;
-    padding-bottom: 1rem;
     margin-right: 2rem;
 }
-.drop-menu2 ul li {
-  display: inline-block;
+.drop-menu2 .drop-menu2-1 li {
+    display: inline-block;
     transition: all 1ms cubic-bezier(0.075, 0.82, 0.165, 1);
     position: relative;
+}
+.drop-menu2-1 {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-right: 2rem;
 }
 .csr {
   position: relative;
@@ -330,6 +337,16 @@ a {
     border: none;
     text-transform: uppercase;
 }
+.dropList2 {
+    list-style: none;
+}
+.dropList2 li {
+    padding: 0.5rem 0;
+    padding-left: 2rem;
+    border: none;
+    text-transform: uppercase;
+}
+
   
 
   .nav-item {
