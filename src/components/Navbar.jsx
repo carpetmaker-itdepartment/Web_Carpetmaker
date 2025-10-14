@@ -45,6 +45,8 @@ function Navbar() {
     const [openSubmenu2, setOpenSubmenu2] = useState(false);
     const [openSubmenu3, setOpenSubmenu3] = useState(false);
     const [openSubmenu4, setOpenSubmenu4] = useState(false);
+    const [openSubmenu5, setOpenSubmenu5] = useState(false);
+
 
 
     const toggleOpen = () => {
@@ -58,6 +60,9 @@ function Navbar() {
     }
     const toggleOpen3 = () => {
         setOpenSubmenu4(!openSubmenu4)
+    }
+    const toggleOpen4 = () => {
+        setOpenSubmenu5(!openSubmenu5)
     }
 
     // ---- activelink 
@@ -160,7 +165,7 @@ function Navbar() {
                                                 <ul>
                                                     <li><NavLink to="/Events/ArchitectExpo">ARCHITECT EXPO</NavLink></li>
                                                     <li><NavLink to="/Events/Isancreativefestival">ISAN CREATIVE FESTIVAL</NavLink></li>
-                                                    <li className="csr"><NavLink to="/Events/Csr" activeclass="active"  style={{ pointerEvents: "none", cursor: "pointer" }}>CSR & COLLABRATION</NavLink>
+                                                    <li className="csr"><NavLink to="/Events/Csr" activeclass="active" style={{ pointerEvents: "none", cursor: "pointer" }}>CSR & COLLABRATION</NavLink>
                                                         <div className="drop-menu2">
                                                             <ul>
                                                                 <li><NavLink to="/Events/Csr&collabration/Communitysupport">COMMUNITY SUPPORT</NavLink></li>
@@ -285,8 +290,25 @@ function Navbar() {
                     <li className=' p-0'>
                         {openSubmenu4 && (
                             <ul className='dropList'>
-                                <li><Link onClick={() => { closeMenu(), navToggle() }}  to="/Events/ArchitectExpo">ARCHITECT EXPO</Link></li>
-                                <li><Link onClick={() => { closeMenu(), navToggle() }}  to="/Events/Isancreativefestival">ISAN CREATIVE FESTIVAL</Link></li>
+                                <li><Link onClick={() => { closeMenu(), navToggle() }} to="/Events/ArchitectExpo">ARCHITECT EXPO</Link></li>
+                                <li><Link onClick={() => { closeMenu(), navToggle() }} to="/Events/Isancreativefestival">ISAN CREATIVE FESTIVAL</Link></li>
+                                <li>
+                                    <Link style={{ pointerEvents: "none", cursor: "pointer" }} className='linkDrop' onClick={() => { closeMenu(), navToggle() }} to="/Events">EVENTS </Link>
+                                    <a onClick={toggleOpen4} className='toggleSubmenu'>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#BBBDC0" className="bi bi-chevron-compact-down" viewBox="0 0 16 16">
+                                            <path fillRule="evenodd" d="M1.553 6.776a.5.5 0 0 1 .67-.223L8 9.44l5.776-2.888a.5.5 0 1 1 .448.894l-6 3a.5.5 0 0 1-.448 0l-6-3a.5.5 0 0 1-.223-.67" />
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li className=' p-0'>
+                                    {openSubmenu5 && (
+                                        <ul className='dropList'>
+                                            <li><Link onClick={() => { closeMenu(), navToggle() }} to="/Events/Csr&collabration/Communitysupport">COMMUNITY SUPPORT</Link></li>
+                                            <li><Link onClick={() => { closeMenu(), navToggle() }} to="/Events/Csr&collabration/Educationalinstitute">EDUCATIONAL INSTITUTE</Link></li>
+                                            <li><Link onClick={() => { closeMenu(), navToggle() }} to="/Events/Csr&collabration/Donation">DONATION</Link></li>
+                                        </ul>
+                                    )}
+                                </li>
                             </ul>
                         )}
                     </li>

@@ -1,0 +1,426 @@
+:root {
+    --bg: #323B55;
+    --bgFont:#BBBDC0;
+    --bgHr: #A79671;
+    --bgFontContents:#555555;
+    --bgContents4: #F4F4F4;
+    --bgfontHome: #7A7777;
+}
+
+h1,h3,p {
+    margin: 0;
+    padding: 0;
+}
+
+.textHero h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 50px;
+    margin: 93px 0;
+    text-align: center;
+}
+
+/* === content Khonkaen === */
+.contentKhonkaen {
+    max-width: 1920px;
+    margin: 0 auto;
+    /* margin-top: 111px; */
+    display: flex;
+    align-items: center;
+    gap: 143.5px;
+}
+.contentKhonkaen img {
+    width: 1067px;
+    height: 800px;
+}
+.textKhonkaen h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+.textKhonkaen p {
+    font-size: 24px;
+    color: var(--bgFontContents);
+}
+
+/* ===== initiative === */
+.containerInitiative {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: flex;
+    gap: 102px;
+    align-items: center;
+}
+.containerInitiative img {
+    width: 1067px;
+    height: 800px;
+}
+.textInitiative {
+    margin-left: 188px;
+}
+.textInitiative h1 {
+    font-family: "Cinzel";
+    color: var(--bgFontContents);
+    font-weight: 300;
+    font-size: 42px;
+}
+.textInitiative p {
+    font-size: 24px;
+    color: var(--bgFontContents);
+}
+
+/* ==== boximage ==== */
+.boxIntiativeimage {
+    max-width: 1920px;
+    margin: 0 auto;
+    margin-top: 111px;
+    display: flex;
+    gap: 44px;
+    padding-left: 113px;
+    padding-right: 113px;
+}
+.boxIntiativeimage img {
+    width: 820px;
+    height: 550px;
+}
+
+/* ==== hr ==== */
+.containerDonation hr {
+    max-width: 500px;
+    margin: 111px auto;
+    background-color: var(--bgHr);
+    height: 3px;
+    border: none;
+}
+
+
+.textCreativity p {
+    color: var(--bgFontContents);
+}
+
+
+/* =========================
+   Global safe helpers
+   (ไม่ทับของเดิมบนจอใหญ่ เพราะมีผลเฉพาะที่ override ใน media queries)
+   ========================= */
+.containerDonation { overflow-x: hidden; }
+
+/* =========================
+   ≥ 1536px (จอใหญ่มาก) — คง layout แต่จัด spacing ให้สมดุล
+   ========================= */
+@media (min-width: 1536px) {
+  .contentKhonkaen,
+  .containerInitiative {
+    gap: 96px;
+  }
+  .boxIntiativeimage {
+    gap: 48px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    justify-content: center;
+  }
+  .contentKhonkaen img { width: 100% !important; height: auto !important; max-width: 900px; }
+  .containerInitiative img { width: 100% !important; height: auto !important; max-width: 800px; }
+  .textInitiative {margin-left: 80px;}
+  .boxIntiativeimage img { width: 100% !important; height: auto !important; max-width: 650px; }
+  .contentKhonkaen img { width: 100% !important; height: auto !important; max-width: 800px; }
+}
+
+/* =========================
+   1280–1535px (Desktop กว้าง)
+   ========================= */
+@media (max-width: 1535px) and (min-width: 1280px) {
+  .contentKhonkaen,
+  .containerInitiative {
+    gap: 72px;
+  }
+  .contentKhonkaen img,
+  .containerInitiative img {
+    width: 48vw;    /* ย่อตาม viewport */
+    height: auto;   /* รักษาอัตราส่วนภาพ */
+  }
+  .textInitiative { margin-left: 80px; }
+  .boxIntiativeimage {
+    gap: 32px;
+    padding-left: 72px;
+    padding-right: 72px;
+    flex-wrap: wrap;
+  }
+  .boxIntiativeimage img {
+    width: 40vw;
+    height: auto;
+  }
+}
+
+/* =========================
+   1024–1279px (Laptop/Mid Desktop)
+   ========================= */
+@media (max-width: 1279px) and (min-width: 1025px) {
+  .textHero h1 { margin: 72px 16px; }
+
+  .contentKhonkaen,
+  .containerInitiative {
+    gap: 48px;
+  }
+  .contentKhonkaen img,
+  .containerInitiative img {
+    width: 46vw;
+    height: auto;
+  }
+  .textInitiative { margin-left: 48px; }
+
+  .boxIntiativeimage {
+    gap: 24px;
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+  .boxIntiativeimage img {
+    width: 42vw;
+    height: auto;
+  }
+
+  .containerDonation hr {
+    max-width: 420px;
+    margin: 80px auto;
+  }
+  .boxIntiativeimage {
+    flex-wrap: wrap;
+  }
+  .containerDonation {
+    margin-top: 10rem;
+  }
+}
+
+/* =========================
+   768–1023px (Tablet แนวนอน/แนวตั้งใหญ่)
+   ========================= */
+@media (max-width: 1024px) and (min-width: 768px) {
+    .containerDonation {
+    margin-top: 10rem;
+  }
+  .textHero h1 {
+    font-size: 28px;
+    margin: 34px 10px;
+  }
+
+  .contentKhonkaen,
+  .containerInitiative {
+    gap: 32px;
+    padding-left: 24px;
+    padding-right: 24px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  .containerInitiative {
+    flex-wrap: wrap-reverse;
+  }
+  .contentKhonkaen {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+  .contentKhonkaen img {
+    width: 100%;
+  }
+  .containerInitiative img {
+    width: 100%;
+    height: auto;
+  }
+  .textKhonkaen h1,
+  .textInitiative h1 {
+    font-size: 34px;
+    margin-bottom: 28px;
+  }
+  .textKhonkaen p,
+  .textInitiative p {
+    font-size: 20px;
+  }
+  .textInitiative { margin-left: 0; }
+
+  .boxIntiativeimage {
+    gap: 20px;
+    padding-left: 24px;
+    padding-right: 24px;
+    flex-wrap: wrap;
+  }
+  .boxIntiativeimage img {
+    width: 48%;
+    height: auto;
+  }
+
+  .containerDonation hr {
+    max-width: 360px;
+    margin: 72px auto;
+  }
+  .textCreativity h1 {
+    font-size: 38px;
+  }
+  .textCreativity p {
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   600–767px (Phablet/เล็กกว่าระดับ Tablet)
+   — เปลี่ยนเป็นแนวตั้ง สลับเรียงภาพ-ข้อความ
+   ========================= */
+@media (max-width: 767px) and (min-width: 600px) {
+    .containerDonation {
+    margin-top: 10rem;
+  }
+  .textHero h1 {
+    font-size: 36px;
+    margin: 56px 12px;
+  }
+
+  .contentKhonkaen {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 16px;
+    text-align: center;
+  }
+  .contentKhonkaen img {
+    width: 100%;
+    height: auto;
+  }
+  .textKhonkaen h1 { font-size: 32px; margin-bottom: 20px; }
+  .textKhonkaen p  { font-size: 18px; }
+
+  .containerInitiative {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 16px;
+    text-align: center;
+  }
+  .containerInitiative img {
+    width: 100%;
+    height: auto;
+  }
+  .textInitiative { margin-left: 0; }
+  .textInitiative h1 { font-size: 32px; }
+  .textInitiative p  { font-size: 18px; }
+
+  .boxIntiativeimage {
+    margin-top: 40px;
+    gap: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .boxIntiativeimage img {
+    width: 100%;
+    height: auto;
+  }
+
+  .containerDonation hr {
+    max-width: 300px;
+    margin: 56px auto;
+  }
+}
+
+/* =========================
+   480–599px (มือถือจอกลาง)
+   ========================= */
+@media (max-width: 599px) and (min-width: 480px) {
+    .containerDonation {
+    margin-top: 10rem;
+  }
+  .textHero h1 {
+    font-size: 32px;
+    margin: 48px 12px;
+  }
+
+  .contentKhonkaen,
+  .containerInitiative {
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 14px;
+    text-align: center;
+  }
+  .contentKhonkaen img,
+  .containerInitiative img {
+    width: 100%;
+    height: auto;
+  }
+  .textKhonkaen h1,
+  .textInitiative h1 { font-size: 28px; margin-bottom: 16px; }
+  .textKhonkaen p,
+  .textInitiative p  { font-size: 16px; }
+
+  .boxIntiativeimage {
+    margin-top: 32px;
+    gap: 14px;
+    padding-left: 14px;
+    padding-right: 14px;
+    grid-template-columns: 1fr; /* เรียงภาพเดี่ยว */
+  }
+  .boxIntiativeimage img { width: 100%; height: auto; }
+
+  .containerDonation hr {
+    max-width: 240px;
+    margin: 48px auto;
+  }
+}
+
+/* =========================
+   ≤ 479px (มือถือจอเล็ก)
+   ========================= */
+@media (max-width: 479px) {
+    .containerDonation {
+    margin-top: 10rem;
+  }
+  .textHero h1 {
+    font-size: 18px;
+    margin: 20px 10px;
+    line-height: 1.25;
+  }
+.textInitiative {
+    margin-left: 0;
+}
+  .contentKhonkaen,
+  .containerInitiative {
+    flex-direction: column;
+    gap: 14px;
+    padding: 0 12px;
+    text-align: center;
+  }
+  .contentKhonkaen img,
+  .containerInitiative img {
+    width: 100%;
+    height: auto;
+  }
+  .textKhonkaen h1,
+  .textInitiative h1 { font-size: 24px; margin-bottom: 12px; }
+  .textKhonkaen p,
+  .textInitiative p  { font-size: 15px; }
+
+  .boxIntiativeimage {
+    margin-top: 28px;
+    gap: 12px;
+    padding-left: 12px;
+    padding-right: 12px;
+    grid-template-columns: 1fr;
+  }
+  .boxIntiativeimage img { width: 100%; height: auto; }
+
+  .containerDonation hr {
+    max-width: 200px;
+    margin: 40px auto;
+  }
+  .containerInitiative {
+    flex-direction: column-reverse;
+  }
+}
+
+/* =========================
+   Animation helpers (optional)
+   — ใช้กับ .animate-left / .animate-right ที่มีอยู่
+   ========================= */
+.animate-left,
+.animate-right { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+.animate-left.show,
+.animate-right.show { opacity: 1; transform: none; }
