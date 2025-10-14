@@ -81,8 +81,8 @@ function Donation() {
           </div>
 
           <div className='boxIntiativeimage'>
-            <img className='w-100 animate-left' src={donation3} alt="" />
-            <img className='w-100 animate-right' src={donation4} alt="" />
+            <img className=' animate-left' src={donation3} alt="" />
+            <img className=' animate-right' src={donation4} alt="" />
           </div>
 
           <hr />
@@ -113,7 +113,7 @@ function Donation() {
           </div>
           
           <hr />
-          
+
         </div>
       )}
     </>

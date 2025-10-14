@@ -111,7 +111,7 @@ h1,h3,p {
 /* =========================
    ≥ 1536px (จอใหญ่มาก) — คง layout แต่จัด spacing ให้สมดุล
    ========================= */
-@media (min-width: 1536px) {
+/* @media (min-width: 1536px) {
   .contentKhonkaen,
   .containerInitiative {
     gap: 96px;
@@ -127,30 +127,29 @@ h1,h3,p {
   .textInitiative {margin-left: 80px;}
   .boxIntiativeimage img { width: 100% !important; height: auto !important; max-width: 650px; }
   .contentKhonkaen img { width: 100% !important; height: auto !important; max-width: 800px; }
-}
+} */
 
 /* =========================
    1280–1535px (Desktop กว้าง)
    ========================= */
-@media (max-width: 1535px) and (min-width: 1280px) {
+@media (max-width: 1600px) and (min-width: 1280px) {
+    
   .contentKhonkaen,
   .containerInitiative {
     gap: 72px;
   }
   .contentKhonkaen img,
-  .containerInitiative img {
-    width: 48vw;    /* ย่อตาม viewport */
-    height: auto;   /* รักษาอัตราส่วนภาพ */
-  }
+  .containerInitiative img { width: 100% !important; height: auto !important; max-width: 800px; }
   .textInitiative { margin-left: 80px; }
   .boxIntiativeimage {
     gap: 32px;
     padding-left: 72px;
     padding-right: 72px;
-    flex-wrap: wrap;
+    justify-content: center;
+
   }
   .boxIntiativeimage img {
-    width: 40vw;
+    width: 650px;
     height: auto;
   }
 }
@@ -224,6 +223,7 @@ h1,h3,p {
   }
   .contentKhonkaen img {
     width: 100%;
+    height: auto;
   }
   .containerInitiative img {
     width: 100%;
@@ -356,13 +356,16 @@ h1,h3,p {
     gap: 14px;
     padding-left: 14px;
     padding-right: 14px;
-    grid-template-columns: 1fr; /* เรียงภาพเดี่ยว */
+    flex-wrap: wrap;
   }
   .boxIntiativeimage img { width: 100%; height: auto; }
 
   .containerDonation hr {
     max-width: 240px;
     margin: 48px auto;
+  }
+  .textInitiative {
+    margin-left: 0;
   }
 }
 
@@ -403,7 +406,7 @@ h1,h3,p {
     gap: 12px;
     padding-left: 12px;
     padding-right: 12px;
-    grid-template-columns: 1fr;
+    flex-wrap: wrap;
   }
   .boxIntiativeimage img { width: 100%; height: auto; }
 
